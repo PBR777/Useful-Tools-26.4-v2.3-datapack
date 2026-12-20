@@ -16,11 +16,7 @@
         "id": "connected_glass",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:connected_glass/0"
-        ]
-      },
+      "item_model": "ut:connected_glass",
       "entity_data": {
         "id": "marker",
         "Tags": [

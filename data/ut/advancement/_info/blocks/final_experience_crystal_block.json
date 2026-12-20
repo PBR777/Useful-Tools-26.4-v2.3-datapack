@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:final_experience_crystal_block"
-          ]
-        }
+        "item_model": "ut:final_experience_crystal_block"
       }
     },
     "title": "终极经验晶体块                        ",

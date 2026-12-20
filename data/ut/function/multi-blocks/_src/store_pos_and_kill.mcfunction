@@ -1,2 +1,2 @@
-function ut:_api/store_pos
+function ut:_lib/store_pos
 kill

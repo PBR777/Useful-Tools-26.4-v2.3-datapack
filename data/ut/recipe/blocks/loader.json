@@ -17,11 +17,7 @@
         "id": "loader",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:loader"
-        ]
-      },
+      "item_model": "ut:loader",
       "entity_data": {
         "id": "marker",
         "Tags": [

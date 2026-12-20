@@ -15,11 +15,7 @@
                   "id": "micro-wither_extractor",
                   "is_block": true
                 },
-                "custom_model_data": {
-                  "strings": [
-                    "ut:micro-wither_extractor"
-                  ]
-                },
+                "item_model": "ut:micro-wither_extractor",
                 "rarity": "rare",
                 "entity_data": {
                   "id": "marker",

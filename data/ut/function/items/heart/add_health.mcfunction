@@ -9,4 +9,4 @@ execute if score @s counter matches 40.. run advancement grant @s only ut:full_h
 
 particle dust{scale: 1.0, color:[1.0, 0.0, 0.0]} ~ ~1 ~ 0.8 0.8 0.8 0 32 force
 playsound entity.experience_orb.pickup player @s ~ ~ ~ 1 0 0
-function ut:_api/change_item_count {count: -1}
+function ut:_lib/change_item_count {count: -1}

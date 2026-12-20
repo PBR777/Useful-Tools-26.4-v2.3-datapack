@@ -1,5 +1,5 @@
 # This
-function ut:_api/y_axis_rotate
+function ut:_lib/y_axis_rotate
 playsound block.metal.place block @a
 
 scoreboard players set @s counter 0

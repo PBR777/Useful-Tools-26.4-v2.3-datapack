@@ -17,11 +17,7 @@
       "lore": [
         [{"text": "含有经验：", "color": "green", "italic": false}, {"text": "0", "color": "blue"}]
       ],
-      "custom_model_data": {
-        "strings": [
-          "ut:xp_extractor/empty"
-        ]
-      },
+      "item_model": "ut:xp_extractor",
       "!max_damage": {},
       "custom_data": {
         "id": "xp_extractor",

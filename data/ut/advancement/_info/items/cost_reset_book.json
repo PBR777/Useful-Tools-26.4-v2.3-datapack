@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:cost_reset_book"
-          ]
-        }
+        "item_model": "ut:cost_reset_book"
       }
     },
     "title": "附魔惩罚重置书                        ",

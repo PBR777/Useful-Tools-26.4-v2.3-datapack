@@ -1,2 +1,2 @@
-execute if function ut:_api/is_storage run return run loot insert ~ ~ ~ loot {pools: [{rolls: 1, entries: [{type: "item", name: "nether_star", modifier: {type: "set_count", count: {type: "uniform", min: 0, max: {type: "score", target: "this", score: "counter2"}}}}]}]}
+execute if function ut:_lib/is_storage run return run loot insert ~ ~ ~ loot {pools: [{rolls: 1, entries: [{type: "item", name: "nether_star", modifier: {type: "set_count", count: {type: "uniform", min: 0, max: {type: "score", target: "this", score: "counter2"}}}}]}]}
 loot spawn ~ ~ ~ loot {pools:[{rolls: 1, entries: [{type: "item", name: "nether_star", modifier: {type: "set_count", count: {type: "uniform", min: 0, max: {type: "score", target: "this", score: "counter2"}}}}]}]}

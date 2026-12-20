@@ -4,19 +4,13 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:denser_experience_crystal_block"
-          ]
-        }
+        "item_model": "ut:denser_experience_crystal_block"
       }
     },
     "title": "高密度经验晶体块                        ",
     "description": [
       "-一种将经验晶体再次与极大量经验在高压下生成的高密度晶体\n",
-      "-在放置时同样会“记住””主人“\n",
-      "-只有其“主人”才可安全破坏此方块\n",
-      "-其他玩家破坏则会爆炸\n",
+      "-只有其拥有者才可安全破坏此方块，其他玩家破坏会爆炸\n",
       {"text": "（此限制不适用于创造玩家...）\n\n", "color": "blue", "italic": true},
       ["-关于",{"text":"经验聚合仓","color":"blue"},": \n"],
       "  ├F: 27935000\n",

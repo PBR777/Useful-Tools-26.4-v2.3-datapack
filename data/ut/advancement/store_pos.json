@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:portal"
-          ]
-        }
+        "item_model": "ut:portal"
       }
     },
     "title": "记录，使用，传送！",

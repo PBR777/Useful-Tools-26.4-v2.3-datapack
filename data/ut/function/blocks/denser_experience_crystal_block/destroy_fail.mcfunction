@@ -1,4 +1,4 @@
 setblock ~ ~ ~ air
-function ut:_api/explode {power:8b}
+function ut:_lib/explode {power:8b}
 kill
 return fail

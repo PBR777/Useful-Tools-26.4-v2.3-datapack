@@ -1,5 +1,5 @@
 execute store result storage ut:temp a.value int 1.0 run scoreboard players get @s counter
-execute as @p[tag=Miner] run function ut:_api/give_xp with storage ut:temp a
+execute as @p[tag=Miner] run function ut:_lib/give_xp with storage ut:temp a
 data remove storage ut:temp a
 
 playsound block.stone.break block @a

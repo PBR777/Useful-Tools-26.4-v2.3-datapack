@@ -18,11 +18,7 @@
         "id": "xp_collector",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:xp_collector"
-        ]
-      },
+      "item_model": "ut:xp_collector",
       "entity_data": {
         "id": "marker",
         "Tags": [

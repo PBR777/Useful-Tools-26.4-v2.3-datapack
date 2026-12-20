@@ -14,11 +14,7 @@
                 "enchantment_glint_override": true,
                 "!max_damage": {},
                 "max_stack_size": 4,
-                "custom_model_data": {
-                  "strings": [
-                    "ut:echo_scroll"
-                  ]
-                },
+                "item_model": "ut:echo_scroll",
                 "custom_data": {
                   "id": "echo_scroll"
                 }

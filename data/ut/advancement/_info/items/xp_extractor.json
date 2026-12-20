@@ -4,10 +4,9 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
+        "item_model": "ut:xp_extractor",
         "custom_model_data": {
-          "strings": [
-            "ut:xp_extractor/full"
-          ]
+          "strings": ["full"]
         }
       }
     },

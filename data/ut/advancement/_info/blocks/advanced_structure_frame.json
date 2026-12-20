@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:advanced_structure_frame/0"
-          ]
-        }
+        "item_model": "ut:advanced_structure_frame"
       }
     },
     "title": "强化结构框架                        ",

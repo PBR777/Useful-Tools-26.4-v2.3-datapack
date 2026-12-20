@@ -15,6 +15,7 @@
         "can_always_eat": true
       },
       "consumable": {
+        "sound": "entity.generic.eat",
         "on_consume_effects": [
           {
             "type": "apply_effects",
@@ -38,11 +39,7 @@
           }
         ]
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:cooked_sniffer_egg"
-        ]
-      },
+      "item_model": "ut:cooked_sniffer_egg",
       "custom_data": {
         "id": "cooked_sniffer_egg"
       }

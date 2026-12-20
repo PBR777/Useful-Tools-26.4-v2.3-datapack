@@ -1,0 +1,2 @@
+data modify entity @s item.components."minecraft:custom_model_data".floats set value [0]
+$execute as @e[type=item_display,distance=..1.2,tag=$(id).main] at @s run function ut:_lib/connectable_block/connecting_each {id:"$(id)"} 

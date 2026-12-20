@@ -1,1 +1,1 @@
-execute positioned ~ ~1 ~ if function ut:_api/is_storage run function ut:blocks/xp_collector/generate
+execute positioned ~ ~1 ~ if function ut:_lib/is_storage run function ut:blocks/xp_collector/generate

@@ -16,11 +16,7 @@
                   "id": "diamond_spike",
                   "is_block": true
                 },
-                "custom_model_data": {
-                  "strings": [
-                    "ut:spike/diamond"
-                  ]
-                },
+                "item_model": "ut:diamond_spike",
                 "entity_data": {
                   "id": "marker",
                   "Tags": [

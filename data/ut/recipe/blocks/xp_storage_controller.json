@@ -18,11 +18,7 @@
         "id": "xp_storage_controller",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:xp_storage_controller"
-        ]
-      },
+      "item_model": "ut:xp_storage_controller",
       "rarity": "epic",
       "entity_data": {
         "id": "marker",

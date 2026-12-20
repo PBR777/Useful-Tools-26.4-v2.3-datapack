@@ -17,11 +17,7 @@
         "id": "filter",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:filter/item"
-        ]
-      },
+      "item_model": "ut:filter/item",
       "entity_data": {
         "id": "marker",
         "Tags": [

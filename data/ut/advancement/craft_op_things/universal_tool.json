@@ -4,11 +4,7 @@
       "icon": {
         "id": "netherite_sword",
         "components": {
-          "custom_model_data": {
-            "strings": [
-              "ut:universal_tool"
-            ]
-          },
+          "item_model": "ut:universal_tool",
           "enchantment_glint_override": true
         }
       },

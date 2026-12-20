@@ -1,1 +1,1 @@
-data modify entity @s item.components."minecraft:custom_model_data".strings set value ["ut:monitor"]
+data modify entity @s item.components."minecraft:item_model" set value "ut:monitor"

@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:micro-xp_storage"
-          ]
-        }
+        "item_model": "ut:micro-xp_storage"
       }
     },
     "title": "经验存储堆模型",

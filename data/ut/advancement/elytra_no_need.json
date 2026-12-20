@@ -4,11 +4,7 @@
     "icon": {
       "id": "crossbow",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:op_crossbow"
-          ]
-        },
+        "item_model": "ut:op_crossbow",
         "charged_projectiles": [
           {
             "id": "firework_rocket"

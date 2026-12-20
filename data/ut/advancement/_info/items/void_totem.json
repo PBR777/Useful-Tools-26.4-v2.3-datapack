@@ -4,11 +4,7 @@
     "icon": {
       "id": "totem_of_undying",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:void_totem"
-          ]
-        }
+        "item_model": "ut:void_totem"
       }
     },
     "title": "虚空图腾                        ",

@@ -5,9 +5,7 @@
       "type": "set_components",
       "components": {
         "custom_model_data": {
-          "strings": [
-            "ut:xp_extractor/empty"
-          ]
+          "strings": ["empty"]
         }
       },
       "condition": {
@@ -22,9 +20,7 @@
       "type": "set_components",
       "components": {
         "custom_model_data": {
-          "strings": [
-            "ut:xp_extractor/default"
-          ]
+          "strings": ["default"]
         }
       },
       "condition": {
@@ -42,9 +38,7 @@
       "type": "set_components",
       "components": {
         "custom_model_data": {
-          "strings": [
-            "ut:xp_extractor/full"
-          ]
+          "strings": ["full"]
         },
         "rarity": "epic"
       },

@@ -2,13 +2,9 @@
     "parent": "ut:craft_op_things/craft_any",
     "display": {
       "icon": {
-        "id": "netherite_sword",
+        "id": "shield",
         "components": {
-          "custom_model_data": {
-            "strings": [
-              "ut:shield"
-            ]
-          },
+          "item_model": "ut:op_shield",
           "enchantment_glint_override": true
         }
       },

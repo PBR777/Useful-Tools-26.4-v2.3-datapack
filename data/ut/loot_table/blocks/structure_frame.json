@@ -15,11 +15,7 @@
                   "id": "structure_frame",
                   "is_block": true
                 },
-                "custom_model_data": {
-                  "strings": [
-                    "ut:structure_frame/0"
-                  ]
-                },
+                "item_model": "ut:structure_frame",
                 "rarity": "uncommon",
                 "entity_data": {
                   "id": "marker",

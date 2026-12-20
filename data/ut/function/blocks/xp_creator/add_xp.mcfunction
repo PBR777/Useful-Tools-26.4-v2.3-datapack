@@ -24,8 +24,8 @@ playsound entity.player.levelup block @a
 particle portal ~ ~ ~ 0 0 0 1 256 force
 
 execute if score @s counter7 matches ..1666665 run return fail
-execute if score @s counter7 matches 1666666..3333332 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.components."minecraft:custom_model_data".strings set value ["ut:xp_orb_1"]
-execute if score @s counter7 matches 3333333..4999999 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.components."minecraft:custom_model_data".strings set value ["ut:xp_orb_2"]
-execute if score @s counter7 matches 5000000..6666665 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.components."minecraft:custom_model_data".strings set value ["ut:xp_orb_3"]
-execute if score @s counter7 matches 6666666..8333332 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.components."minecraft:custom_model_data".strings set value ["ut:xp_orb_4"]
-                                                         execute on passengers run data modify entity @s[tag=xp_creator.orb] item.components."minecraft:custom_model_data".strings set value ["ut:xp_orb_5"]
+execute if score @s counter7 matches 1666666..3333332 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.count set value 2
+execute if score @s counter7 matches 3333333..4999999 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.count set value 3
+execute if score @s counter7 matches 5000000..6666665 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.count set value 4
+execute if score @s counter7 matches 6666666..8333332 on passengers run return run data modify entity @s[tag=xp_creator.orb] item.count set value 5
+                                                         execute on passengers run data modify entity @s[tag=xp_creator.orb] item.count set value 6

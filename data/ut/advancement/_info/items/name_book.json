@@ -4,11 +4,7 @@
     "icon": {
       "id": "writable_book",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:name_book"
-          ]
-        }
+        "item_model": "ut:name_book"
       }
     },
     "title": "命名之书                        ",

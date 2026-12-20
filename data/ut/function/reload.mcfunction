@@ -35,7 +35,7 @@
     scoreboard objectives add UUID.1 dummy
     scoreboard objectives add UUID.2 dummy
     scoreboard objectives add UUID.3 dummy
-    execute as @a run function ut:_api/get_uuid
+    execute as @a run function ut:_lib/get_uuid
 
   scoreboard players set $const.150 value 150
 

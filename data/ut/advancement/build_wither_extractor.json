@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-          "custom_model_data": {
-            "strings": [
-              "ut:structure_frame/0"
-            ]
-          }
+        "item_model": "ut:structure_frame"
       }
     },
     "title": "提取",

@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:xp_generator"
-          ]
-        }
+        "item_model": "ut:xp_generator"
       }
     },
     "title": "无中生有",

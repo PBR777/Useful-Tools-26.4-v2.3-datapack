@@ -17,11 +17,7 @@
       "lore": [
         {"text": "探矿镐等级：III", "color": "green", "italic": false}
       ],
-      "custom_model_data": {
-        "strings": [
-          "ut:iron_ore_finder"
-        ]
-      },
+      "item_model": "ut:iron_ore_finder",
       "!max_damage": {},
       "custom_data": {
         "id": "ore_finder",

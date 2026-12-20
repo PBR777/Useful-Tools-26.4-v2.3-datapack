@@ -17,11 +17,7 @@
     "id": "warped_fungus_on_a_stick",
     "components": {
       "item_name": "测距尺",
-      "custom_model_data": {
-        "strings": [
-          "ut:ruler"
-        ]
-      },
+      "item_model": "ut:ruler",
       "!max_damage": {},
       "custom_data": {
         "id": "ruler"

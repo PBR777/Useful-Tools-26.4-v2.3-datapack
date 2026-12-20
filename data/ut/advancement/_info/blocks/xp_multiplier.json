@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:xp_multiplier"
-          ]
-        }
+        "item_model": "ut:xp_multiplier"
       }
     },
     "title": "经验倍增器                        ",

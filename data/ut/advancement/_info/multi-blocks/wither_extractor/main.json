@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:nether_star_block"
-          ]
-        }
+        "item_model": "ut:nether_star_block"
       }
     },
     "title": "凋零提取仓                        ",

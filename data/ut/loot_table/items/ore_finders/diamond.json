@@ -14,11 +14,7 @@
                 "lore": [
                   {"text": "探矿镐等级：IV", "color": "green", "italic": false}
                 ],
-                "custom_model_data": {
-                  "strings": [
-                    "ut:diamond_ore_finder"
-                  ]
-                },
+                "item_model": "ut:diamond_ore_finder",
                 "!max_damage": {},
                 "custom_data": {
                   "id": "ore_finder",

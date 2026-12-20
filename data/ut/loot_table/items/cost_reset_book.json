@@ -11,11 +11,7 @@
               "type": "set_components",
               "components": {
                 "item_name": "附魔惩罚重置书",
-                "custom_model_data": {
-                  "strings": [
-                    "ut:cost_reset_book"
-                  ]
-                },
+                "item_model": "ut:cost_reset_book",
                 "!max_damage": {},
                 "custom_data": {
                   "id": "cost_reset_book"

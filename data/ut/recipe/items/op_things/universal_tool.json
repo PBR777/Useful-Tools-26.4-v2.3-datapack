@@ -19,11 +19,7 @@
     "id": "netherite_sword",
     "components": {
       "item_name": "下界之星全能工具",
-      "custom_model_data": {
-        "strings": [
-          "ut:universal_tool"
-        ]
-      },
+      "item_model": "ut:universal_tool",
       "enchantments": {
         "fortune": 16,
         "looting": 16

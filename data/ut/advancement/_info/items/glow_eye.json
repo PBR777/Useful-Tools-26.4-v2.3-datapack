@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:glow_eye"
-          ]
-        }
+        "item_model": "ut:glow_eye"
       }
     },
     "title": {"text": "荧光之眼                        ", "color": "yellow"},

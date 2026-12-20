@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:xp_cookie"
-          ]
-        }
+        "item_model": "ut:xp_cookie"
       }
     },
     "title": "知识饼干",

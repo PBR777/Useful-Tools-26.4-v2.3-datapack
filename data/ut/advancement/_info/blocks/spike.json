@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:spike/normal"
-          ]
-        }
+        "item_model": "ut:spike"
       }
     },
     "title": "地刺                        ",

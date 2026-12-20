@@ -11,6 +11,6 @@ function ut:multi-blocks/_src/detect_fail_title
 # Particle
 function ut:multi-blocks/_src/detect_fail_particle with storage ut:temp pos
 
-function ut:_api/tp with storage ut:temp pos
+function ut:_lib/tp with storage ut:temp pos
 execute at @s run function ut:multi-blocks/_src/detect_fail_particle2
 tp ~ ~ ~

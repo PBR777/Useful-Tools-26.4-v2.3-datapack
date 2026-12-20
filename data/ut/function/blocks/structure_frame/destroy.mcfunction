@@ -1,6 +1,6 @@
 setblock ~ ~ ~ air
 tag @s remove structure_frame.main
-function ut:_api/connectable_block/connecting {id:"structure_frame"}
+function ut:_lib/connectable_block/connecting {id:"structure_frame"}
 
 playsound block.metal.break block @a ~ ~ ~ 1 0.8
 particle block{block_state:"obsidian"} ~ ~ ~ 0.3 0.3 0.3 0 64

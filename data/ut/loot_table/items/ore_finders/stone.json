@@ -16,11 +16,7 @@
                     "text": "探矿镐等级：II", "color": "green", "italic": false
                   }
                 ],
-                "custom_model_data": {
-                  "strings": [
-                    "ut:stone_ore_finder"
-                  ]
-                },
+                "item_model": "ut:stone_ore_finder",
                 "!max_damage": {},
                 "custom_data": {
                   "id": "ore_finder",

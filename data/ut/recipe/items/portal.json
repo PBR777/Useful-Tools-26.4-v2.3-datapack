@@ -10,11 +10,7 @@
     "id": "warped_fungus_on_a_stick",
     "components": {
       "item_name": "传送器",
-      "custom_model_data": {
-        "strings": [
-          "ut:portal"
-        ]
-      },
+      "item_model": "ut:portal",
       "rarity": "uncommon",
       "lore": [
         {"text": "尚未记录坐标", "color": "green", "italic" :false}

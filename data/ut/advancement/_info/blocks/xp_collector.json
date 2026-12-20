@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:xp_collector"
-          ]
-        }
+        "item_model": "ut:xp_collector"
       }
     },
     "title": "经验收集器                        ",

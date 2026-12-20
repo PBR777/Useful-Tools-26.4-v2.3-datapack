@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:loot_block"
-          ]
-        }
+        "item_model": "ut:loot_block"
       }
     },
     "title": "生物战利品生成器                        ",

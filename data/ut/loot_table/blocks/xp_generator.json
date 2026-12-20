@@ -15,11 +15,7 @@
                   "id": "xp_generator",
                   "is_block": true
                 },
-                "custom_model_data": {
-                  "strings": [
-                    "ut:xp_generator"
-                  ]
-                },
+                "item_model": "ut:xp_generator",
                 "rarity": "epic",
                 "entity_data": {
                   "id": "marker",

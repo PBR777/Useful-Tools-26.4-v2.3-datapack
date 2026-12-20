@@ -15,11 +15,7 @@
                   "id": "xp_creator",
                   "is_block": true
                 },
-                "custom_model_data": {
-                  "strings": [
-                    "ut:xp_creator"
-                  ]
-                },
+                "item_model": "ut:xp_creator",
                 "rarity": "rare",
                 "entity_data": {
                   "id": "marker",

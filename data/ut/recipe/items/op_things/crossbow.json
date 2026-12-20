@@ -18,11 +18,7 @@
     "id": "crossbow",
     "components": {
       "item_name": "下界之星弩",
-      "custom_model_data": {
-        "strings": [
-          "ut:op_crossbow"
-        ]
-      },
+      "item_model": "ut:op_crossbow",
       "charged_projectiles": [
         {
           "id": "arrow"

@@ -19,11 +19,7 @@
         "id": "advanced_structure_frame",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:advanced_structure_frame/0"
-        ]
-      },
+      "item_model": "ut:advanced_structure_frame",
       "rarity": "rare",
       "entity_data": {
         "id": "marker",

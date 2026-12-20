@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:xp_multiplier"
-          ]
-        }
+        "item_model": "ut:xp_multiplier"
       }
     },
     "title": "经验黑洞",

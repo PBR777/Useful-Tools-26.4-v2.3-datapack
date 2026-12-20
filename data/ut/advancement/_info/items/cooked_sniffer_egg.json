@@ -4,11 +4,7 @@
     "icon": {
       "id": "iron_nugget",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:cooked_sniffer_egg"
-          ]
-        }
+        "item_model": "ut:cooked_sniffer_egg"
       }
     },
     "title": "煎嗅探兽蛋                        ",

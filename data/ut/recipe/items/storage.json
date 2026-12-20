@@ -13,11 +13,7 @@
     "id": "warped_fungus_on_a_stick",
     "components": {
       "item_name": "便携存储",
-      "custom_model_data": {
-        "strings": [
-          "ut:storage"
-        ]
-      },
+      "item_model": "ut:storage",
       "rarity": "uncommon",
       "!max_damage": {},
       "custom_data": {

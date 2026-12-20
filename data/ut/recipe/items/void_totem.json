@@ -9,11 +9,7 @@
     "id": "totem_of_undying",
     "components": {
       "item_name": "虚空图腾",
-      "custom_model_data": {
-        "strings": [
-          "ut:void_totem"
-        ]
-      },
+      "item_model": "ut:void_totem",
       "rarity": "rare",
       "!max_damage": {},
       "custom_data": {

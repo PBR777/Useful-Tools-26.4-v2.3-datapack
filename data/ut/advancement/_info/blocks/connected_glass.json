@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:connected_glass/0"
-          ]
-        }
+        "item_model": "ut:connected_glass"
       }
     },
     "title": "无框玻璃                        ",

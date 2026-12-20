@@ -21,11 +21,7 @@
         "id": "digger",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:digger"
-        ]
-      },
+      "item_model": "ut:digger",
       "entity_data": {
         "id": "marker",
         "Tags": [

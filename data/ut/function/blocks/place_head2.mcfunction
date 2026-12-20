@@ -6,7 +6,7 @@ tag @s add block.main
 tag @s add ut.block
 $data modify entity @s CustomName set value "$(id)"
 data modify entity @s item.id set value "ghast_spawn_egg"
-$data modify entity @s item.components."minecraft:custom_model_data".strings set value ["ut:$(id)"]
+$data modify entity @s item.components."minecraft:item_model" set value "ut:$(id)"
 
 tag @s add block.build
 $function ut:blocks/$(id)/place

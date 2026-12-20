@@ -2,7 +2,7 @@ $function ut:multi-blocks/$(id)/build_fail
 
 execute align xyz run tp ~ ~ ~
 
-function ut:_api/store_pos
+function ut:_lib/store_pos
 data modify storage ut:temp pos.id set from storage ut:temp multi-block.blocks[-1]
 data modify storage ut:temp pos.multi-block_id set from storage ut:temp multi-block.id
 data modify storage ut:temp pos.Pos set from entity @s Pos

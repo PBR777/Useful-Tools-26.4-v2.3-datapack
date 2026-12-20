@@ -4,17 +4,13 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:pure_experience_crystal_block"
-          ]
-        }
+        "item_model": "ut:pure_experience_crystal_block"
       }
     },
     "title": "纯净经验晶体块                        ",
     "description": [
       "-将高密度晶体再次用经验提纯的晶体块\n",
-      "-无论任何玩家，需要破坏20次才可破坏\n",
+      "-只有其拥有者才可破坏此方块\n",
       {"text": "（此限制不适用于创造玩家...）\n\n", "color": "blue", "italic": true},
       ["-关于",{"text":"经验聚合仓","color":"blue"},": \n"],
       "  ├F: 480000000\n",

@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:digger"
-          ]
-        }
+        "item_model": "ut:digger"
       }
     },
     "title": "激光挖矿机                        ",

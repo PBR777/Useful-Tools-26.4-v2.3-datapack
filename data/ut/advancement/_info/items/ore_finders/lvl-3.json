@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:iron_ore_finder"
-          ]
-        }
+        "item_model": "ut:iron_ore_finder"
       }
     },
     "title": "III级探矿镐                        ",

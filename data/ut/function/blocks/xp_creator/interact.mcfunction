@@ -1,4 +1,4 @@
-execute at @e[tag=xp_multiplier.main,type=item_display,distance=..8] run function ut:_api/particle_to_block with entity @s item.components."minecraft:custom_data"
+execute at @e[tag=xp_multiplier.main,type=item_display,distance=..8] run function ut:_lib/particle_to_block with entity @s item.components."minecraft:custom_data"
 
 execute if entity @p[tag=InteractingPlayer,predicate=ut:handheld/offhand/xp_singularity] run return run function ut:blocks/xp_creator/input_xp_with_singularity
 

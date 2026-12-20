@@ -25,11 +25,7 @@
         {"italic": false, "text": "  ├T: 640"},
         {"italic": false, "text": "  └E: -"}
       ],
-      "custom_model_data": {
-        "strings": [
-          "ut:nether_star_block"
-        ]
-      },
+      "item_model": "ut:nether_star_block",
       "rarity": "uncommon",
       "entity_data": {
         "id": "marker",

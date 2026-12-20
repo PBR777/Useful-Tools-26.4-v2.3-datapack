@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:display_box"
-          ]
-        }
+        "item_model": "ut:display_box"
       }
     },
     "title": "套娃",

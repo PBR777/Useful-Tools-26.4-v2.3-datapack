@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:wrench"
-          ]
-        }
+        "item_model": "ut:wrench"
       }
     },
     "title": "扳手                        ",

@@ -1,0 +1,1 @@
+$item modify entity @s[gamemode=!creative] weapon.offhand {type:"set_count","add":true,"count":$(count)}

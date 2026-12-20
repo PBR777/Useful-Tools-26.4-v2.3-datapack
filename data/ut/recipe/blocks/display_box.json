@@ -15,11 +15,7 @@
     "count": 4,
     "components": {
       "item_name": "物品展示箱",
-      "custom_model_data": {
-        "strings": [
-          "ut:display_box"
-        ]
-      },
+      "item_model": "ut:display_box",
       "custom_data": {
         "id": "display_box",
         "is_block": true

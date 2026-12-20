@@ -1,1 +1,1 @@
-$item modify entity @s weapon.offhand {function: "set_components", components: {custom_name: $(raw), "!item_name": {}}}
+$item modify entity @s weapon.offhand {type:"set_components",components:{item_name:$(raw)}}

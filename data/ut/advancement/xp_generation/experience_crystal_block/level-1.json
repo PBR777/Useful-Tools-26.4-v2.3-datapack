@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:experience_crystal_block"
-          ]
-        }
+        "item_model": "ut:experience_crystal_block"
       }
     },
     "title": "高强度晶体",

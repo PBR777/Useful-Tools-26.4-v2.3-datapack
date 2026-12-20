@@ -19,11 +19,7 @@
         "id": "micro-xp_storage",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:micro-xp_storage"
-        ]
-      },
+      "item_model": "ut:micro-xp_storage",
       "rarity": "rare",
       "entity_data": {
         "id": "marker",

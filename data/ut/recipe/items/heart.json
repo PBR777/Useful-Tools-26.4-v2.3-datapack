@@ -13,11 +13,7 @@
     "id": "warped_fungus_on_a_stick",
     "components": {
       "item_name": {"text": "心之容器", "color": "red"},
-      "custom_model_data": {
-        "strings": [
-          "ut:heart"
-        ]
-      },
+      "item_model": "ut:heart",
       "!max_damage": {},
       "max_stack_size": 20,
       "custom_data": {

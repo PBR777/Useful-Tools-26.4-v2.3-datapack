@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:micro-wither_extractor"
-          ]
-        }
+        "item_model": "ut:micro-wither_extractor"
       }
     },
     "title": "凋灵提取仓模型",

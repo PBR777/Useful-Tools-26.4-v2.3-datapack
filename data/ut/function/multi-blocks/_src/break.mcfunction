@@ -11,7 +11,7 @@ execute unless entity @s[tag=multi-block.main] run return 1
 tag @s remove multi-block.main
 $tag @s remove multi-block.$(id).main
 $execute at @s run function ut:multi-blocks/$(id)/break_down
-function ut:_api/remove_block_action
+function ut:_lib/remove_block_action
 execute on passengers if entity @s[tag=multi-block.main.part] run kill
 
 # 记录被破坏的方块

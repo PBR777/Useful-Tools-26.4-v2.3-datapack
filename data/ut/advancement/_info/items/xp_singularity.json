@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:xp_multiplier/core"
-          ]
-        }
+        "item_model": "ut:xp_multiplier/core"
       }
     },
     "title": {"text": "经验奇点                       ", "color": "dark_green"},

@@ -19,11 +19,7 @@
         "id": "loot_block",
         "is_block": true
       },
-      "custom_model_data": {
-        "strings": [
-          "ut:loot_block"
-        ]
-      },
+      "item_model": "ut:loot_block",
       "entity_data": {
         "id": "marker",
         "Tags": [

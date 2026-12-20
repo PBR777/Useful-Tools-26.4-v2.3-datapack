@@ -21,11 +21,7 @@
                   {"italic": false, "text": "  ├T: -"},
                   {"italic": false, "text": "  └E: 30000"}
                 ],
-                "custom_model_data": {
-                  "strings": [
-                    "ut:xp_multiplier"
-                  ]
-                },
+                "item_model": "ut:xp_multiplier",
                 "rarity": "rare",
                 "entity_data": {
                   "id": "marker",

@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:echo_scroll"
-          ]
-        },
+        "item_model": "ut:echo_scroll",
         "enchantment_glint_override": true
       }
     },

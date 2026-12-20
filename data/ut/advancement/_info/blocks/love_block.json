@@ -4,11 +4,7 @@
     "icon": {
       "id": "ghast_spawn_egg",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:love_block"
-          ]
-        }
+        "item_model": "ut:love_block"
       }
     },
     "title": "动物繁殖机                        ",

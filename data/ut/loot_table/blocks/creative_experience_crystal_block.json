@@ -27,11 +27,7 @@
                   {"italic": false, "text": "  ├T: 2147483647"},
                   {"italic": false, "text": "  └E: 2147483647"}
                 ],
-                "custom_model_data": {
-                  "strings": [
-                    "ut:creative_experience_crystal_block"
-                  ]
-                },
+                "item_model": "ut:creative_experience_crystal_block",
                 "entity_data": {
                   "id": "marker",
                   "Tags": [

@@ -1,0 +1,1 @@
+$item modify entity @s[gamemode=!creative] weapon.mainhand {type:"set_count",add:true,count:$(count)}

@@ -4,11 +4,7 @@
     "icon": {
       "id": "warped_fungus_on_a_stick",
       "components": {
-        "custom_model_data": {
-          "strings": [
-            "ut:xp_extractor/empty"
-          ]
-        }
+        "item_model": "ut:xp_extractor"
       }
     },
     "title": "特殊注射器",
