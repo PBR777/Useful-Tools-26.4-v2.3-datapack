@@ -1,0 +1,18 @@
+{
+  "parent": "ut:_info/items/op_things/_info",
+  "display": {
+    "icon": {
+      "id": "nether_star"
+    },
+    "title": "下界之星盔甲                        ",
+    "description": "拥有超高防御力和特殊功能且不毁的装备",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

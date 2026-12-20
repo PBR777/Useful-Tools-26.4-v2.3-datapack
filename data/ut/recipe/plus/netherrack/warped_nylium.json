@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:netherrack",
+  "result": {
+    "id": "warped_nylium"
+  }
+}

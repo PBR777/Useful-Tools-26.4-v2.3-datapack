@@ -1,0 +1,15 @@
+{
+  "values": [
+    "#portals",
+    "barrier",
+    "bedrock",
+    "end_portal_frame",
+    "water",
+    "lava",
+    "command_block",
+    "chain_command_block",
+    "repeating_command_block",
+    "structure_block",
+    "jigsaw"
+  ]
+}

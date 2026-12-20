@@ -1,0 +1,25 @@
+{
+    "parent": "ut:craft_op_things/craft_any_armor",
+    "display": {
+      "icon": {
+        "id": "iron_helmet",
+        "components": {
+          "enchantment_glint_override": true
+        }
+      },
+      "title": "顶级安全帽",
+      "description": "制作下界之星头盔",
+      "frame": "goal"
+    },
+    "criteria": {
+      "": {
+        "trigger": "recipe_crafted",
+        "conditions": {
+          "recipes": "ut:items/op_things/helmet"
+        }
+      }
+    },
+    "rewards": {
+      "experience": 8192
+    }
+  }

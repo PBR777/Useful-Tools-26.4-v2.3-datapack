@@ -1,0 +1,12 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "enchanted_book",
+    "enchanted_book",
+    "enchanted_book",
+    "glass_bottle"
+  ],
+  "result": {
+    "id": "experience_bottle"
+  }
+}

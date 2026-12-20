@@ -1,0 +1,30 @@
+{
+  "parent": "ut:_info/items/xp_extractor",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_cookie"
+          ]
+        }
+      }
+    },
+    "title": {"text": "经验曲奇                       ", "color": "dark_green"},
+    "description":[
+      ["只可通过", {"text": "经验收集器", "color": "blue"}, "获得\n"],
+      ["-使用时：\n"],
+      "  ├消耗曲奇并给予玩家所含的经验\n",
+      ["  └当副手拿着", {"text": "经验提取器", "color": "blue"}, "时：\n"],
+      ["    └将所存经验存入", {"text": "经验提取器", "color": "blue"}]
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

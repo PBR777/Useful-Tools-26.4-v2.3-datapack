@@ -1,0 +1,9 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "lava_bucket"
+  ],
+  "result": {
+    "id": "obsidian"
+  }
+}

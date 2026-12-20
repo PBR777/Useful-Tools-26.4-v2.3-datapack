@@ -1,0 +1,26 @@
+{
+  "parent": "ut:root",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+          "custom_model_data": {
+            "strings": [
+              "ut:heart"
+            ]
+          }
+      }
+    },
+    "title": "重装坦克",
+    "description": "用心之容器为自己添加20颗心！",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 32768
+  }
+}

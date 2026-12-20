@@ -1,0 +1,37 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "iei",
+    "nNn",
+    "iei"
+  ],
+  "key": {
+    "i": "iron_block",
+    "n": "netherite_ingot",
+    "e": "experience_bottle",
+    "N": "nether_star"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "经验制造机",
+      "custom_data": {
+        "id": "xp_creator",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:xp_creator"
+        ]
+      },
+      "rarity": "rare",
+      "entity_data": {
+        "id": "marker",
+        "Tags": ["block.placing"],
+        "data": {
+          "id": "xp_creator"
+        }
+      }
+    }
+  }
+}

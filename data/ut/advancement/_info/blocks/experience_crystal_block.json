@@ -1,0 +1,34 @@
+{
+  "parent": "ut:_info/blocks/nether_star_block",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:experience_crystal_block"
+          ]
+        }
+      }
+    },
+    "title": "经验晶体块                        ",
+    "description": [
+      "-一种将下界之星与大量经验在高压下生成的晶体\n",
+      "-在放置时会“记住””主人“\n",
+      "-只有其“主人”才可破坏此方块\n",
+      {"text": "（此限制不适用于创造玩家...）\n\n", "color": "blue", "italic": true},
+      ["-关于",{"text":"经验聚合仓","color":"blue"},": \n"],
+      "  ├F: 2250000\n",
+      "  ├T: 160\n",
+      "  └E: 100000"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {}
+}

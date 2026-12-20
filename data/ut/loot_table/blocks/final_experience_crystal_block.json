@@ -1,0 +1,50 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "ghast_spawn_egg",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "终极经验晶体块",
+                "rarity": "epic",
+                "custom_data": {
+                  "id": "final_experience_crystal_block",
+                  "is_block": true,
+                  "fuel": {
+                    "fuel1": 2147483647,
+                    "fuel2": 35000
+                  }
+                },
+                "lore": [
+                  {"italic": false, "text": "经验聚合仓："},
+                  {"italic": false, "text": "  ├F: 2147483647"},
+                  {"italic": false, "text": "  ├T: 35000"},
+                  {"italic": false, "text": "  └E: 80000000"}
+                ],
+                "custom_model_data": {
+                  "strings": [
+                    "ut:final_experience_crystal_block"
+                  ]
+                },
+                "entity_data": {
+                  "id": "marker",
+                  "Tags": [
+                    "block.placing"
+                  ],
+                  "data": {
+                    "id": "final_experience_crystal_block"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

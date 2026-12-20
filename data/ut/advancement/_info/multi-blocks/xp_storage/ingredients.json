@@ -1,0 +1,38 @@
+{
+  "parent": "ut:_info/multi-blocks/xp_storage/main",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_storage_controller"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "材料                        ",
+    "description": [
+      "-材料：\n",
+      {"text":"  ├经验存储控制器：1\n","color":"blue"},
+      "  ├无框玻璃：7x64+32=480\n",
+      "  ├高级结构框架：1x64+32=96\n",
+      "  ├下界之星块：53\n",
+      "  ├结构框架：48\n",
+      "  └经验倍增器：1"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/xp_storage_controller"
+    ]
+  }
+}

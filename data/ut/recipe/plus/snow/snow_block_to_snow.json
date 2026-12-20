@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "snow_block",
+  "result": {
+    "id": "snow",
+    "count": 4
+  }
+}

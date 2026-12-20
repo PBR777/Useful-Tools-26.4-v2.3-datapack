@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/items/cost_reset_book",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:ruler"
+          ]
+        }
+      }
+    },
+    "title": "测距尺                        ",
+    "description":[
+      "-使用时：\n",
+      "  └测量玩家与玩家指向方块的距离\n",
+      "-最远128格"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/ruler"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "###",
+    "#G#",
+    "###"
+  ],
+  "key": {
+    "#": "gold_block",
+    "G": "golden_apple"
+  },
+  "result": {
+    "id": "enchanted_golden_apple"
+  }
+}

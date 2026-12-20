@@ -1,0 +1,50 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#TT",
+    "T/ ",
+    " / "
+  ],
+  "key": {
+    "#": "stone",
+    "T": "#stone_crafting_materials",
+    "/": "stick"
+  },
+  "result": {
+    "id": "warped_fungus_on_a_stick",
+    "components": {
+      "item_name": "石探矿镐",
+      "lore": [
+        {
+          "text": "探矿镐等级：II", "color": "green", "italic": false
+        }
+      ],
+      "custom_model_data": {
+        "strings": [
+          "ut:stone_ore_finder"
+        ]
+      },
+      "!max_damage": {},
+      "custom_data": {
+        "id": "ore_finder",
+        "lvl": 2
+      },
+      "attribute_modifiers": [
+        {
+          "id": "ut:ore_finder",
+          "type": "attack_speed",
+          "amount": -2.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "id": "ut:ore_finder",
+          "type": "attack_damage",
+          "amount": 3.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

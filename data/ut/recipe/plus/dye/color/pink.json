@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:dye",
+  "result": {
+    "id": "pink_dye"
+  }
+}

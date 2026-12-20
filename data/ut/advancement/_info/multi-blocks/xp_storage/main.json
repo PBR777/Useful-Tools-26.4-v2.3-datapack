@@ -1,0 +1,30 @@
+{
+  "parent": "ut:_info/multi-blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_storage_controller"
+          ]
+        }
+      }
+    },
+    "title": "经验存储堆                        ",
+    "description": [
+      "-是一个巨大的经验池\n",
+      "-可以储存4611686018427387903点经验"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "": {
+      "trigger": "using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {
+              "id": "universal_tool"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ut:items/op_things/uniserval_tool/use"
+  }
+}

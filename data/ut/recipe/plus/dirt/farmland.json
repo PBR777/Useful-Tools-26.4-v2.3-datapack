@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#dirt",
+  "result": {
+    "id": "farmland"
+  }
+}

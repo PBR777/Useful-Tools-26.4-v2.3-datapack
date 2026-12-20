@@ -1,0 +1,26 @@
+{
+  "parent": "ut:_info/items/root",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:diamond_ore_finder"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "探矿镐                        ",
+    "description": "探矿镐是一种可以让你在前期快速寻找矿物的工具，它会探测垂直坐标下的矿物，可探测的矿物因等级而异",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

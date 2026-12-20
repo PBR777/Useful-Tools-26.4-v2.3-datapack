@@ -1,0 +1,28 @@
+{
+  "parent": "ut:root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+          "custom_model_data": {
+            "strings": [
+              "ut:structure_frame/0"
+            ]
+          }
+      }
+    },
+    "title": "提取",
+    "description": "建造一台凋灵提取仓",
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "ut:nether_star"
+    ]
+  }
+}

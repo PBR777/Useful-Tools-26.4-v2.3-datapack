@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/blocks/super_hopper",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:filter/item"
+          ]
+        }
+      }
+    },
+    "title": "漏斗过滤器                        ",
+    "description": [
+      "-当上方漏斗第一个物品只剩下一个时：\n",
+      "  └尝试锁住所在漏斗，阻止物品运输\n",
+      "-需要放置在漏斗上"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/filter"
+    ]
+  }
+}

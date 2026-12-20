@@ -1,0 +1,1 @@
+$data modify entity @s text set value ["Max Output: ", {text:"$(b)", color: "red"}, " + ", {text: "$(a)", color: "blue"}, " / ", {text: "322122547050", color: "green"}]

@@ -1,0 +1,1 @@
+execute as @e[tag=xp_creator.main,type=item_display,distance=..8] at @s run function ut:blocks/xp_creator/api/update_value

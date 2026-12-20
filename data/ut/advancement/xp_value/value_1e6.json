@@ -1,0 +1,19 @@
+{
+  "parent": "ut:xp_value/value_1e5",
+  "display": {
+    "icon": {
+      "id": "gold_block"
+    },
+    "title": "经验泳池？",
+    "description": "在经验提取器里储存1000000点经验",
+    "frame": "goal"
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 500000
+  }
+}

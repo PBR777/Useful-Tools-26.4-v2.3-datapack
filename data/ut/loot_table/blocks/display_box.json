@@ -1,0 +1,39 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "ghast_spawn_egg",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "物品展示箱",
+                "custom_model_data": {
+                  "strings": [
+                    "ut:display_box"
+                  ]
+                },
+                "custom_data": {
+                  "id": "display_box",
+                  "is_block": true
+                },
+                "entity_data": {
+                  "id": "marker",
+                  "Tags": [
+                    "block.placing"
+                  ],
+                  "data": {
+                    "id": "display_box"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

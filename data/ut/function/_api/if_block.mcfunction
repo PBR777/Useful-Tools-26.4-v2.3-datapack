@@ -1,0 +1,1 @@
+$return run execute align xyz if block ~ ~ ~ barrier if entity @n[tag=$(id),type=item_display,dx=0]

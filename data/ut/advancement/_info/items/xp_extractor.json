@@ -1,0 +1,36 @@
+{
+  "parent": "ut:_info/items/storage",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_extractor/full"
+          ]
+        }
+      }
+    },
+    "title": "经验提取器                        ",
+    "description":[
+      ["-使用时：\n"],
+      "  └尝试提取1级经验\n",
+      ["-潜行使用时：\n"],
+      "  └尝试注射1级经验\n",
+      "-如果储存的经验到达2147483647点：\n",
+      "  └注射将不再消耗经验"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/xp_extractor"
+    ]
+  }
+}

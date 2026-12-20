@@ -1,0 +1,36 @@
+{
+  "parent": "ut:_info/blocks/smelter",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:digger"
+          ]
+        }
+      }
+    },
+    "title": "激光挖矿机                        ",
+    "description": [
+      "-每1分钟：\n",
+      "  ├根据所在维度产生矿石\n",
+      "  ├当上方是容器时：\n",
+      "  │ └将矿石自动存入\n",
+      "  └否则：\n",
+      "    └直接弹出"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/digger"
+    ]
+  }
+}

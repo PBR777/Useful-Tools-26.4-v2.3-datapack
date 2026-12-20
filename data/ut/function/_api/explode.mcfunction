@@ -1,0 +1,1 @@
+$summon creeper ~ ~ ~ {Tags:["expolde_entity"],Fuse:0s,Invulnerable:1b,NoAI:1b,ExplosionRadius:$(power)b}

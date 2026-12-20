@@ -1,0 +1,29 @@
+{
+  "parent": "ut:_info/blocks/micro-model/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:micro-wither_extractor"
+          ]
+        }
+      }
+    },
+    "title": "凋灵提取仓模型",
+    "description": "",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/micro-wither_extractor"
+    ]
+  }
+}

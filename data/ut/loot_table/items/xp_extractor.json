@@ -1,0 +1,51 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "warped_fungus_on_a_stick",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "经验提取器",
+                "lore": [
+                  [{"text": "含有经验：", "color": "green", "italic": false}, {"text": "0", "color": "blue"}]
+                ],
+                "custom_model_data": {
+                  "strings": [
+                    "ut:xp_extractor/empty"
+                  ]
+                },
+                "!max_damage": {},
+                "custom_data": {
+                  "id": "xp_extractor",
+                  "value": 0,
+                  "full": false
+                },
+                "attribute_modifiers": [
+                  {
+                    "id": "ut:xp_extracter",
+                    "type": "attack_speed",
+                    "amount": -1.2,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "id": "ut:xp_extracter",
+                    "type": "attack_damage",
+                    "amount": 2.0,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

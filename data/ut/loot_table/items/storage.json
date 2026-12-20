@@ -1,0 +1,32 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "warped_fungus_on_a_stick",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "便携存储",
+                "custom_model_data": {
+                  "strings": [
+                    "ut:storage"
+                  ]
+                },
+                "rarity": "uncommon",
+                "!max_damage": {},
+                "custom_data": {
+                  "id": "storage",
+                  "hotbar_storage": [{}, {}, {}, {}, {}, {}, {} ,{}, {}]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

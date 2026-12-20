@@ -1,0 +1,36 @@
+{
+  "parent": "ut:_info/blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:spike/normal"
+          ]
+        }
+      }
+    },
+    "title": "地刺                        ",
+    "description": [
+      "-每次对生物造成10点伤害\n",
+      "-算作玩家击杀\n",
+      {"text": "-不能造成击退\n", "color": "red"},
+      {"text": "-无法伤害免疫摔落伤害的生物\n", "color": "red"},
+      {"text": "-不能伤害到固体方块上的生物\n\n", "color": "red"},
+      "-需要放置在固体方块上"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/spike"
+    ]
+  }
+}

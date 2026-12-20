@@ -1,0 +1,18 @@
+{
+  "parent": "ut:xp_value/value_1e3",
+  "display": {
+    "icon": {
+      "id": "copper_block"
+    },
+    "title": "压缩经验",
+    "description": "在经验提取器里储存10000点经验"
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 5000
+  }
+}

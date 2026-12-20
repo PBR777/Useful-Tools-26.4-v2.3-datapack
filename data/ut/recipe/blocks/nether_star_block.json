@@ -1,0 +1,43 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "nether_star"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "下界之星块",
+      "custom_data": {
+        "id": "nether_star_block",
+        "is_block": true,
+        "fuel": {
+          "fuel1": 14000,
+          "fuel2": 640
+        }
+      },
+      "lore": [
+        {"italic": false, "text": "经验聚合仓："},
+        {"italic": false, "text": "  ├F: 14000"},
+        {"italic": false, "text": "  ├T: 640"},
+        {"italic": false, "text": "  └E: -"}
+      ],
+      "custom_model_data": {
+        "strings": [
+          "ut:nether_star_block"
+        ]
+      },
+      "rarity": "uncommon",
+      "entity_data": {
+        "id": "marker",
+        "Tags": ["block.placing"],
+        "data": {
+          "id": "nether_star_block"
+        }
+      }
+    }
+  }
+}

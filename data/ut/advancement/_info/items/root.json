@@ -1,0 +1,26 @@
+{
+  "parent": "ut:_info/root",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:portal"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "物品                        ",
+    "description": "你可以在这里看到所有关于实用工具物品的信息",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

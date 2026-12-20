@@ -1,0 +1,30 @@
+{
+  "parent": "ut:craft_xp_extrator",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_creator"
+          ]
+        }
+      }
+    },
+    "title": "回馈正比于成本",
+    "description": "制作经验制造机以无中生有经验！"
+  },
+  "criteria": {
+    "": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:blocks/xp_creator"
+      }
+    }
+  },
+  "rewards": {
+    "loot": [
+      "ut:blocks/xp_creator"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#crimson_stems",
+  "result": {
+    "id": "crimson_hanging_sign",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:concretes",
+  "result": {
+    "id": "white_concrete_powder"
+  }
+}

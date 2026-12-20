@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:glass",
+  "result": {
+    "id": "glass_pane",
+    "count": 4
+  }
+}

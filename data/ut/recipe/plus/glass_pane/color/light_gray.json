@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:glass_panes",
+  "result": {
+    "id": "light_gray_stained_glass_pane"
+  }
+}

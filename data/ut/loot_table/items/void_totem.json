@@ -1,0 +1,31 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "totem_of_undying",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "虚空图腾",
+                "custom_model_data": {
+                  "strings": [
+                    "ut:void_totem"
+                  ]
+                },
+                "rarity": "rare",
+                "!max_damage": {},
+                "custom_data": {
+                  "id": "void_totem"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

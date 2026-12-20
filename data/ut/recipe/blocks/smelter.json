@@ -1,0 +1,39 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "iHi",
+    "LFL",
+    "iDi"
+  ],
+  "key": {
+    "i": "iron_ingot",
+    "H": "hopper",
+    "L": "lava_bucket",
+    "F": "furnace",
+    "D": "dropper"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "熔炼器",
+      "custom_data": {
+        "id": "smelter",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:smelter"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "smelter"
+        }
+      }
+    }
+  }
+}

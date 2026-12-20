@@ -1,0 +1,35 @@
+{
+  "parent": "ut:xp_generation/experience_crystal_block/level-2",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:pure_experience_crystal_block"
+          ]
+        }
+      }
+    },
+    "title": "没有蒸馏法",
+    "description": "获得一个纯净经验晶体块",
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ghast_spawn_egg",
+            "predicates": {
+              "custom_data": {
+                "id": "pure_experience_crystal_block"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

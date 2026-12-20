@@ -1,0 +1,38 @@
+{
+  "parent": "ut:xp_generation/experience_crystal_block/level-4",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:final_experience_crystal_block"
+          ]
+        }
+      }
+    },
+    "title": "聚合堆首选",
+    "description": "获得一个终极经验晶体块",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ghast_spawn_egg",
+            "predicates": {
+              "custom_data": {
+                "id": "final_experience_crystal_block"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 65536
+  }
+}

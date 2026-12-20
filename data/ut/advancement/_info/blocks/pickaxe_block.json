@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/blocks/cutter",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:pickaxe_block"
+          ]
+        }
+      }
+    },
+    "title": "方块破坏器                        ",
+    "description": [
+      "-尝试破坏正前方的方块\n",
+      "  └掉落4x下界之星\n",
+      {"text": "（别想着能破坏基岩）", "color": "blue", "italic": true}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/pickaxe_block"
+    ]
+  }
+}

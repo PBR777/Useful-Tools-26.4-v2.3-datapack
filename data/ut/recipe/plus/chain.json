@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "iron_ingot",
+  "result": {
+    "id": "iron_chain",
+    "count": 8
+  }
+}

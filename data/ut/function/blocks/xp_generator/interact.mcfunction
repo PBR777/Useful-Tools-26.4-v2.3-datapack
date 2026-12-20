@@ -1,0 +1,1 @@
+function ut:multi-blocks/_api/detect {id:"xp_generator",pos:"^-2 ^-2 ^-4"}

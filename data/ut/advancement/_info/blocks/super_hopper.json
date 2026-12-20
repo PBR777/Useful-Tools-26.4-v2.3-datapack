@@ -1,0 +1,29 @@
+{
+  "parent": "ut:_info/blocks/diamond_spike",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:super_hopper/item"
+          ]
+        }
+      }
+    },
+    "title": "漏斗加速器                        ",
+    "description": "-加速漏斗所在的漏斗",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/super_hopper"
+    ]
+  }
+}

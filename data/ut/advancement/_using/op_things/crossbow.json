@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "shot_crossbow",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {
+              "id": "op_crossbow"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ut:items/op_things/crossbow/use"
+  }
+}

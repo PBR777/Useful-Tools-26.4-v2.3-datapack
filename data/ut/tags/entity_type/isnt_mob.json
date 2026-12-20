@@ -1,0 +1,30 @@
+{
+  "values": [
+    "item_display",
+    "armor_stand",
+    "item_frame",
+    "glow_item_frame",
+    "area_effect_cloud",
+    "marker",
+    "item",
+    "experience_orb",
+    "text_display",
+    "block_display",
+    "#arrows",
+    "falling_block",
+    "evoker_fangs",
+    "trident",
+    "wind_charge",
+    "tnt",
+    "minecart",
+    "tnt_minecart",
+    "chest_minecart",
+    "hopper_minecart",
+    "furnace_minecart",
+    "spawner_minecart",
+    "command_block_minecart",
+    "lightning_bolt",
+    "llama_spit",
+    "wither_skull"
+  ]
+}

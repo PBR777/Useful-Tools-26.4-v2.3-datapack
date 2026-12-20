@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#wool",
+  "result": {
+    "id": "white_wool"
+  }
+}

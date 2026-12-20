@@ -1,0 +1,34 @@
+{
+  "parent": "ut:xp_generation/experience_crystal_block/level-1",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:denser_experience_crystal_block"
+          ]
+        }
+      }
+    },
+    "title": "比液压更好！",
+    "description": "获得一个高密度经验晶体块"
+  },
+  "criteria": {
+    "": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ghast_spawn_egg",
+            "predicates": {
+              "custom_data": {
+                "id": "denser_experience_crystal_block"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

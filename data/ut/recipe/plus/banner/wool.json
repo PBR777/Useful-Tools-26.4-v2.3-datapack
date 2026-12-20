@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#banners",
+  "result": {
+    "id": "white_wool",
+    "count": 6
+  }
+}

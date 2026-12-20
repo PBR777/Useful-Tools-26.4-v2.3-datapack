@@ -1,0 +1,18 @@
+{
+  "parent": "ut:_info/items/root",
+  "display": {
+    "icon": {
+      "id": "nether_star"
+    },
+    "title": "下界之星工具                        ",
+    "description": "下界之星工具是比下界合金工具更好的工具，同样拥有抗火效果，还拥有OP功能",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

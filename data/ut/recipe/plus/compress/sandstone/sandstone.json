@@ -1,0 +1,10 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "sandstone"
+  ],
+  "result": {
+    "id": "sand",
+    "count": 4
+  }
+}

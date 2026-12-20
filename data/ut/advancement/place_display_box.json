@@ -1,0 +1,18 @@
+{
+  "parent": "ut:root",
+  "display": {
+    "icon": {
+      "id": "item_frame"
+    },
+    "title": "收藏家",
+    "description": "放置一个正在展示物品的物品展示箱"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

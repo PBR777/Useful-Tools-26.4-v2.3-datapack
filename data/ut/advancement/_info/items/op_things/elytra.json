@@ -1,0 +1,27 @@
+{
+  "parent": "ut:_info/items/op_things/helmet",
+  "display": {
+    "icon": {
+      "id": "elytra",
+      "components": {
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "下界之星鞘翅                        ",
+    "description":[
+      "-高防御但不丢失飞行能力"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/op_things/elytra"
+    ]
+  }
+}

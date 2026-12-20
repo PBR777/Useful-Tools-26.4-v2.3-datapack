@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#wool",
+  "result": {
+    "count": 8,
+    "id": "pink_carpet"
+  }
+}

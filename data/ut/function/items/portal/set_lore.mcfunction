@@ -1,0 +1,1 @@
+$data modify entity @s item.components."minecraft:lore" set value [[{text: "维度：", color: "green", italic: false}, {text: "$(level)", color: "blue"}], [{text: "x: ", color: "green", italic: false},{text: "$(x)", color: "blue"} , ", y: ", {"text": "$(y)", "color": "blue"}, ", z: ", {"text": "$(z)", "color": "blue"}]]

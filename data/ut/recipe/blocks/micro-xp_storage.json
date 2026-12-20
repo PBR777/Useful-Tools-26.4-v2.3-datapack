@@ -1,0 +1,39 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "ggg",
+    "gng",
+    "NdN"
+  ],
+  "key": {
+    "g": "#ut:glass",
+    "n": "nether_star",
+    "N": "netherite_ingot",
+    "d": "diamond"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "经验存储堆模型",
+      "custom_data": {
+        "id": "micro-xp_storage",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:micro-xp_storage"
+        ]
+      },
+      "rarity": "rare",
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "micro-xp_storage"
+        }
+      }
+    }
+  }
+}

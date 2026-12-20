@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#beds",
+  "result": {
+    "id": "white_wool",
+    "count": 3
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "ghast_spawn_egg",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "自动树场",
+                "custom_data": {
+                  "id": "cutter",
+                  "is_block": true
+                },
+                "custom_model_data": {
+                  "strings": [
+                    "ut:cutter"
+                  ]
+                },
+                "entity_data": {
+                  "id": "marker",
+                  "Tags": [
+                    "block.placing"
+                  ],
+                  "data": {
+                    "id": "cutter"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

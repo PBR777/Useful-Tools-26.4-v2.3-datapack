@@ -1,0 +1,29 @@
+{
+  "parent": "ut:xp_value/value_1e9",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_multiplier"
+          ]
+        }
+      }
+    },
+    "title": "经验黑洞",
+    "description": "在经验提取器里储存2147483647点经验",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "ut:nether_star",
+      "ut:nether_star"
+    ]
+  }
+}

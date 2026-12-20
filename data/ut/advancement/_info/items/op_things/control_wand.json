@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/items/op_things/crossbow",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:control_wand"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "控制之仗                        ",
+    "description":[
+      "-像重力枪一样为所欲为的控制实体\n",
+      "-最远32格"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/op_things/control_wand"
+    ]
+  }
+}

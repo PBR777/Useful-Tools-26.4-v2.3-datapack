@@ -1,0 +1,29 @@
+{
+  "parent": "ut:_info/blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:cutter"
+          ]
+        }
+      }
+    },
+    "title": "自动树场                        ",
+    "description": "-会将整棵树砍到并会将木头生产在其后方的机器",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/cutter"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "offhand": {
+        "predicates": {
+          "custom_data": {
+            "id": "xp_extractor",
+            "full": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "ut:xp_generation/experience_crystal_block/level-3",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:perfect_experience_crystal_block"
+          ]
+        }
+      }
+    },
+    "title": "但不是最好！",
+    "description": "获得一个完美的经验晶体块",
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ghast_spawn_egg",
+            "predicates": {
+              "custom_data": {
+                "id": "perfect_experience_crystal_block"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

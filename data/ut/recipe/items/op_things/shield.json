@@ -1,0 +1,59 @@
+{
+  "type": "crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "#n#",
+    "OSO",
+    "#N#"
+  ],
+  "key": {
+    "#": "iron_block",
+    "n": "netherite_ingot",
+    "O": "obsidian",
+    "S": "shield",
+    "N": "nether_star"
+  },
+  "result": {
+    "id": "shield",
+    "components": {
+      "item_name": "下界之星盾",
+      "custom_model_data": {
+        "strings": [
+          "ut:op_shield"
+        ]
+      },
+      "!max_damage": {},
+      "damage_resistant": {
+        "types": "#is_fire"
+      },
+      "enchantment_glint_override": true,
+      "rarity": "epic",
+      "custom_data": {
+        "id": "op_shield"
+      },
+      "attribute_modifiers": [
+        {
+          "id": "ut:op_shield",
+          "type": "attack_damage",
+          "amount": 1.0,
+          "operation": "add_multiplied_total",
+          "slot": "hand"
+        },
+        {
+          "id": "ut:op_shield",
+          "type": "sweeping_damage_ratio",
+          "amount": 1.0,
+          "operation": "add_value",
+          "slot": "hand"
+        },
+        {
+          "id": "ut:op_shield",
+          "type": "burning_time",
+          "amount": -1.0,
+          "operation": "add_multiplied_total",
+          "slot": "hand"
+        }
+      ]
+    }
+  }
+}

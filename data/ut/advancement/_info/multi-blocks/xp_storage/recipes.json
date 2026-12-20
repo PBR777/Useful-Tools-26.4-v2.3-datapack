@@ -1,0 +1,25 @@
+{
+  "parent": "ut:_info/multi-blocks/xp_storage/explode",
+  "display": {
+    "icon": {
+      "id": "knowledge_book"
+    },
+    "title": "制作配方                        ",
+    "description": [
+      "-在其顶端放置容器并放入指定的材料，将会消耗材料和一定量的经验，弹出成品至下方的容器内。\n",
+      "-消耗的经验值是红色条代表的经验值（即是总消耗经验值=消耗经验值*2147483648）\n",
+      {"text":"-经验不足或下方没有容器时材料会被奇点销毁！\n","color":"red"},
+      {"text":"-输入多余的材料也会被奇点销毁！\n","color":"red"}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": []
+  }
+}

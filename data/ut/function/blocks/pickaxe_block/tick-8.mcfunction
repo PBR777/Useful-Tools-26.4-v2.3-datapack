@@ -1,0 +1,1 @@
+execute positioned ^ ^ ^1 unless block ~ ~ ~ #ut:unbreakable run setblock ~ ~ ~ air destroy

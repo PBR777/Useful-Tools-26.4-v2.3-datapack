@@ -1,0 +1,27 @@
+{
+  "parent": "ut:_info/items/op_things/elytra",
+  "display": {
+    "icon": {
+      "id": "golden_leggings",
+      "components": {
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "下界之星护腿                        ",
+    "description":[
+      "-使穿戴者不会在潜行时减速，就连地形也没法影响移动速度"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/op_things/leggings"
+    ]
+  }
+}

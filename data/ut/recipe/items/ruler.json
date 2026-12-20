@@ -1,0 +1,31 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#IW",
+    "PPP"
+  ],
+  "key": {
+    "#": "yellow_dye",
+    "I": [
+      "ink_sac",
+      "black_dye"
+    ],
+    "W": "iron_nugget",
+    "P": "paper"
+  },
+  "result": {
+    "id": "warped_fungus_on_a_stick",
+    "components": {
+      "item_name": "测距尺",
+      "custom_model_data": {
+        "strings": [
+          "ut:ruler"
+        ]
+      },
+      "!max_damage": {},
+      "custom_data": {
+        "id": "ruler"
+      }
+    }
+  }
+}

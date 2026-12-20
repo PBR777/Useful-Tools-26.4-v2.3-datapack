@@ -1,0 +1,29 @@
+{
+  "parent": "ut:create_xp_multiplier",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_creator"
+          ]
+        }
+      }
+    },
+    "title": "过载？",
+    "description": "用扳手与一个连接16台经验倍增器的经验制造机互动",
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "ut:blocks/xp_multiplier",
+      "ut:blocks/xp_creator"
+    ]
+  }
+}

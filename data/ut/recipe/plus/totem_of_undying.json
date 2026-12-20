@@ -1,0 +1,17 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    " # ",
+    "GEG",
+    " g "
+  ],
+  "key": {
+    "#": "gold_block",
+    "G": "gold_nugget",
+    "E": "enchanted_golden_apple",
+    "g": "gold_ingot"
+  },
+  "result": {
+    "id": "totem_of_undying"
+  }
+}

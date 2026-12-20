@@ -1,0 +1,1 @@
+$attribute @s max_health modifier add ut:heart $(value) add_value

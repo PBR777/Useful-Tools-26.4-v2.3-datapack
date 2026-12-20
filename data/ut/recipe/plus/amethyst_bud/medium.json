@@ -1,0 +1,11 @@
+{
+  "type": "stonecutting",
+  "ingredient": [
+    "amethyst_block",
+    "amethyst_cluster",
+    "large_amethyst_bud"
+  ],
+  "result": {
+    "id": "medium_amethyst_bud"
+  }
+}

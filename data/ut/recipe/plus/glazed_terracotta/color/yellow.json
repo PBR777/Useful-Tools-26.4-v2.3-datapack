@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:glazed_terracotta",
+  "result": {
+    "id": "yellow_glazed_terracotta"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "type": "crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ASP",
+    "nMn",
+    "NRN"
+  ],
+  "key": {
+    "S": "netherite_shovel",
+    "P": "netherite_pickaxe",
+    "A": "netherite_axe",
+    "n": "netherite_block",
+    "M": "mace",
+    "N": "nether_star",
+    "R": "netherite_upgrade_smithing_template"
+  },
+  "result": {
+    "id": "netherite_sword",
+    "components": {
+      "item_name": "下界之星全能工具",
+      "custom_model_data": {
+        "strings": [
+          "ut:universal_tool"
+        ]
+      },
+      "enchantments": {
+        "fortune": 16,
+        "looting": 16
+      },
+      "consumable": {
+        "consume_seconds": 2147483647
+      },
+      "!max_damage": {},
+      "rarity": "epic",
+      "custom_data": {
+        "id": "universal_tool"
+      },
+      "tool": {
+        "rules": [
+          {
+            "blocks": "#mineable/shovel",
+            "speed": 256,
+            "correct_for_drops": true
+          },
+          {
+            "blocks": "#mineable/pickaxe",
+            "speed": 256,
+            "correct_for_drops": true
+          },
+          {
+            "blocks": "#mineable/hoe",
+            "speed": 256,
+            "correct_for_drops": true
+          },
+          {
+            "blocks": "#mineable/axe",
+            "speed": 256,
+            "correct_for_drops": true
+          },
+          {
+            "blocks": "#wool",
+            "speed": 256,
+            "correct_for_drops": true
+          },
+          {
+            "blocks": "cobweb",
+            "speed": 256,
+            "correct_for_drops": true
+          }
+        ],
+        "default_mining_speed": 256
+      },
+      "attribute_modifiers": [
+        {
+          "id": "ut:universal_tool",
+          "type": "attack_speed",
+          "amount": 20.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "id": "ut:universal_tool",
+          "type": "attack_damage",
+          "amount": 32.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "id": "ut:universal_tool",
+          "type": "sweeping_damage_ratio",
+          "amount": 1.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

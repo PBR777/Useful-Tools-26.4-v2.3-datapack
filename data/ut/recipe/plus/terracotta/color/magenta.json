@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#terracotta",
+  "result": {
+    "id": "magenta_terracotta"
+  }
+}

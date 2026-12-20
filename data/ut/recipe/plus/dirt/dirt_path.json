@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:dirt",
+  "result": {
+    "id": "dirt_path"
+  }
+}

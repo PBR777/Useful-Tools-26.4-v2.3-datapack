@@ -1,0 +1,36 @@
+{
+  "parent": "ut:_info/items/xp_extractor",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:portal"
+          ]
+        }
+      }
+    },
+    "title": "传送器                        ",
+    "description":[
+      "-使用时：\n",
+      "  ├未记录坐标时：\n",
+      "  │ └记录玩家所在坐标\n",
+      "  └已记录坐标时：\n",
+      "    └传送到记录的坐标\n",
+      "-支持夸维度传送"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/name_book"
+    ]
+  }
+}

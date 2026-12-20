@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#cherry_logs",
+  "result": {
+    "id": "stripped_cherry_log",
+    "count": 1
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "type": "any_of",
+  "terms": [
+    {
+      "type": "all_of",
+      "terms": [
+        {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "position": {
+                "y": {
+                  "max": -1
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "inverted",
+          "term": {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "overworld"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "location": {
+          "position": {
+            "y": {
+              "max": -65
+            }
+          },
+          "dimension": "overworld"
+        }
+      }
+    }
+  ]
+}

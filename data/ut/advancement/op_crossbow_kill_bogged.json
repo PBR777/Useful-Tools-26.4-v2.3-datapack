@@ -1,0 +1,52 @@
+{
+  "parent": "ut:craft_op_things/crossbow",
+  "display": {
+    "icon": {
+      "id": "crossbow",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:op_crossbow"
+          ]
+        },
+        "charged_projectiles": [
+          {
+            "id": "arrow"
+          }
+        ],
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "顶级试炼",
+    "description": "用下界之星弩射杀一只80格外的沼骸",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "bogged",
+            "distance": {
+              "absolute": {
+                "min": 80.0
+              }
+            }
+          }
+        },
+        "killing_blow": {
+          "direct_entity": {
+            "entity_type": "arrow",
+            "nbt": "{Tags:['op_arrow']}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 16384
+  }
+}

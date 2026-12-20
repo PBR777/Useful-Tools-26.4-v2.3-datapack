@@ -1,0 +1,55 @@
+{
+  "parent": "ut:craft_op_things/crossbow",
+  "display": {
+    "icon": {
+      "id": "crossbow",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:op_crossbow"
+          ]
+        },
+        "charged_projectiles": [
+          {
+            "id": "firework_rocket"
+          }
+        ],
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "还要啥鞘翅？",
+    "description": "将下界之星弩拿在副手，然后起飞..."
+  },
+  "criteria": {
+    "": {
+      "trigger": "shot_crossbow",
+      "conditions": {
+        "player": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "offhand": {
+                "predicates": {
+                  "custom_data": {
+                    "id": "op_crossbow"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "predicates": {
+            "custom_data": {
+              "id": "op_crossbow"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

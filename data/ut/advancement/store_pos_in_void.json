@@ -1,0 +1,26 @@
+{
+  "parent": "ut:used_void_totem",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:portal"
+          ]
+        }
+      }
+    },
+    "title": "向往",
+    "description": "在虚空下使用传送器记录坐标",
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

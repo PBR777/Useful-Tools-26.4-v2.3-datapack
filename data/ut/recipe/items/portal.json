@@ -1,0 +1,35 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "ender_pearl",
+    "emerald_block",
+    "diamond",
+    "netherite_scrap"
+  ],
+  "result": {
+    "id": "warped_fungus_on_a_stick",
+    "components": {
+      "item_name": "传送器",
+      "custom_model_data": {
+        "strings": [
+          "ut:portal"
+        ]
+      },
+      "rarity": "uncommon",
+      "lore": [
+        {"text": "尚未记录坐标", "color": "green", "italic" :false}
+      ],
+      "!max_damage": {},
+      "custom_data": {
+        "id": "portal",
+        "pos_storage": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "level": "overworld",
+          "isLocated": false
+        }
+      }
+    }
+  }
+}

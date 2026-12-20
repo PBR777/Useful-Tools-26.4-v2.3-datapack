@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:connected_glass/0"
+          ]
+        }
+      }
+    },
+    "title": "无框玻璃                        ",
+    "description": [
+      "-纹理连接且防爆的玻璃\n",
+      {"text": "（拥有3600000.8的爆炸抗性！）", "color": "blue", "italic": true}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/connected_glass",
+      "ut:blocks/connected_glass_via_stonecutter"
+    ]
+  }
+}

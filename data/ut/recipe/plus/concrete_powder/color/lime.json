@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:concrete_powder",
+  "result": {
+    "id": "lime_concrete_powder"
+  }
+}

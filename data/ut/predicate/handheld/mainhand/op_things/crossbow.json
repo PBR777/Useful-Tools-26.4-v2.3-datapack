@@ -1,0 +1,15 @@
+{
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "mainhand": {
+        "predicates": {
+          "custom_data": {
+            "id": "op_crossbow"
+          }
+        }
+      }
+    }
+  }
+}

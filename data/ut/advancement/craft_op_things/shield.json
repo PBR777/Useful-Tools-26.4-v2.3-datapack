@@ -1,0 +1,30 @@
+{
+    "parent": "ut:craft_op_things/craft_any",
+    "display": {
+      "icon": {
+        "id": "netherite_sword",
+        "components": {
+          "custom_model_data": {
+            "strings": [
+              "ut:shield"
+            ]
+          },
+          "enchantment_glint_override": true
+        }
+      },
+      "title": "比某盾好用！",
+      "description": "制作下界之星盾",
+      "frame": "goal"
+    },
+    "criteria": {
+      "": {
+        "trigger": "recipe_crafted",
+        "conditions": {
+          "recipes": "ut:items/op_things/shield"
+        }
+      }
+    },
+    "rewards": {
+      "experience": 8192
+    }
+  }

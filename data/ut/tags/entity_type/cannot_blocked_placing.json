@@ -1,0 +1,35 @@
+{
+  "values": [
+    "#ut:block_part",
+    "area_effect_cloud",
+
+    "item_frame",
+    "glow_item_frame",
+    "painting",
+
+    "item",
+    "experience_orb",
+
+    "#arrows",
+    "splash_potion",
+    "lingering_potion",
+    "experience_bottle",
+    "trident",
+    "firework_rocket",
+    "ender_pearl",
+    "eye_of_ender",
+    "fishing_bobber",
+    "snowball",
+    "fireball",
+    "small_fireball",
+    "wind_charge",
+    "dragon_fireball",
+    "egg",
+    "llama_spit",
+    "wither_skull",
+
+    "falling_block",
+    "evoker_fangs",
+    "lightning_bolt"
+  ]
+}

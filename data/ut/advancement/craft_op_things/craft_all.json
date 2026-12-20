@@ -1,0 +1,67 @@
+{
+  "parent": "ut:craft_op_things/craft_any",
+  "display": {
+    "icon": {
+      "id": "nether_star"
+    },
+    "title": "凋零克星",
+    "description": "制作所有下界之星工具和装备！",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/helmet"
+      }
+    },
+    "elytra": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/elytra"
+      }
+    },
+    "leggings": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/leggings"
+      }
+    },
+    "boots": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/boots"
+      }
+    },
+    "control_wand": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/control_wand"
+      }
+    },
+    "crossbow": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/crossbow"
+      }
+    },
+    "universal_tool": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/universal_tool"
+      }
+    },
+    "shield": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/op_things/shield"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 65536,
+    "loot": [
+      "ut:nether_star"
+    ]
+  }
+}

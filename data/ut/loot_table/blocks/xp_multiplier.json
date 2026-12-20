@@ -1,0 +1,44 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "ghast_spawn_egg",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "经验倍增器",
+                "custom_data": {
+                  "id": "xp_multiplier",
+                  "is_block": true
+                },
+                "lore": [
+                  {"italic": false, "text": "经验聚合仓："},
+                  {"italic": false, "text": "  ├F: -"},
+                  {"italic": false, "text": "  ├T: -"},
+                  {"italic": false, "text": "  └E: 30000"}
+                ],
+                "custom_model_data": {
+                  "strings": [
+                    "ut:xp_multiplier"
+                  ]
+                },
+                "rarity": "rare",
+                "entity_data": {
+                  "id": "marker",
+                  "Tags": ["block.placing"],
+                  "data": {
+                    "id": "xp_multiplier"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

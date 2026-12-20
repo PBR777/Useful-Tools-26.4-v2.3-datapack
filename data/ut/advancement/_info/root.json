@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:wrench"
+          ]
+        }
+      }
+    },
+    "title": "实用工具手册",
+    "description": "你可以在这里看到所有关于实用工具的信息",
+    "background": "ut:block/final_experience_crystal_block",
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

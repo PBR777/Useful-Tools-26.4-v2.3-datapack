@@ -1,0 +1,29 @@
+{
+  "parent": "ut:_info/blocks/structure_frame",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:advanced_structure_frame/0"
+          ]
+        }
+      }
+    },
+    "title": "强化结构框架                        ",
+    "description": "-多方块结构的高级单位",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/advanced_structure_frame"
+    ]
+  }
+}

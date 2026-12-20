@@ -1,0 +1,30 @@
+{
+    "parent": "ut:craft_op_things/craft_any",
+    "display": {
+      "icon": {
+        "id": "netherite_sword",
+        "components": {
+          "custom_model_data": {
+            "strings": [
+              "ut:universal_tool"
+            ]
+          },
+          "enchantment_glint_override": true
+        }
+      },
+      "title": "4+1工具",
+      "description": "制作下界之星全能工具",
+      "frame": "goal"
+    },
+    "criteria": {
+      "": {
+        "trigger": "recipe_crafted",
+        "conditions": {
+          "recipes": "ut:items/op_things/universal_tool"
+        }
+      }
+    },
+    "rewards": {
+      "experience": 8192
+    }
+  }

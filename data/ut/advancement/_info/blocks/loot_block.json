@@ -1,0 +1,34 @@
+{
+  "parent": "ut:_info/blocks/digger",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:loot_block"
+          ]
+        }
+      }
+    },
+    "title": "生物战利品生成器                        ",
+    "description": [
+      "-每1分钟：\n",
+      "  └生成一次半径5格内生物的战利品\n",
+      "-不会对生物造成伤害\n",
+      {"text": "（那只是特效而已）", "color": "blue", "italic": true}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/loot_block"
+    ]
+  }
+}

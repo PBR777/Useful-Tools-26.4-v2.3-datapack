@@ -1,0 +1,9 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "water_bucket"
+  ],
+  "result": {
+    "id": "ice"
+  }
+}

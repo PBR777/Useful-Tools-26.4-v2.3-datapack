@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#banners",
+  "result": {
+    "id": "cyan_banner"
+  }
+}

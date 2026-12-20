@@ -1,0 +1,31 @@
+{
+  "parent": "ut:_info/multi-blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:nether_star_block"
+          ]
+        }
+      }
+    },
+    "title": "凋零提取仓                        ",
+    "description": [
+      "-每1分钟：\n",
+      ["  ├产出random(0, floor(min(n, 32) / 8))个",{"translate": "item.minecraft.nether_star"},"\n"],
+      "  └n为提取仓内凋零的数量"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": []
+  }
+}

@@ -1,0 +1,1 @@
+$data modify entity @s item.id set value "$(color)_wool"

@@ -1,0 +1,36 @@
+{
+  "parent": "ut:_info/items/root",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:wrench"
+          ]
+        }
+      }
+    },
+    "title": "扳手                        ",
+    "description":[
+      "实用工具的基础\n",
+      ["-对本数据包方块", {"keybind": "key.use"}, "时：\n"],
+      "  └互动分块",
+      ["-潜行对本数据包方块", {"keybind": "key.use"}, "时：\n"],
+      "  └尝试破坏方块"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/storage"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#cherry_logs",
+  "result": {
+    "id": "cherry_pressure_plate",
+    "count": 6
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    " C ",
+    "CEC",
+    " C "
+  ],
+  "key": {
+    "C": "chest",
+    "E": "ender_chest"
+  },
+  "result": {
+    "id": "warped_fungus_on_a_stick",
+    "components": {
+      "item_name": "便携存储",
+      "custom_model_data": {
+        "strings": [
+          "ut:storage"
+        ]
+      },
+      "rarity": "uncommon",
+      "!max_damage": {},
+      "custom_data": {
+        "id": "storage",
+        "hotbar_storage": [{}, {}, {}, {}, {}, {}, {} ,{}, {}]
+      }
+    }
+  }
+}

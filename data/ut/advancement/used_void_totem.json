@@ -1,0 +1,26 @@
+{
+  "parent": "ut:store_pos",
+  "display": {
+    "icon": {
+      "id": "totem_of_undying",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:void_totem"
+          ]
+        }
+      }
+    },
+    "title": "虚空之神",
+    "description": "制作虚空图腾以在掉入虚空时救你一命",
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+        "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

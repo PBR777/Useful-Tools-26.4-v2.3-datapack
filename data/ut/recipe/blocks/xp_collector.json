@@ -1,0 +1,37 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "iHi",
+    "HEH",
+    "iHi"
+  ],
+  "key": {
+    "i": "iron_ingot",
+    "H": "hopper",
+    "E": "experience_bottle"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "经验收集器",
+      "custom_data": {
+        "id": "xp_collector",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:xp_collector"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "xp_collector"
+        }
+      }
+    }
+  }
+}

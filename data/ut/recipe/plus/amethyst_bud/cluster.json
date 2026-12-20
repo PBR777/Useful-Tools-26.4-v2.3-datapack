@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "amethyst_block",
+  "result": {
+    "id": "amethyst_cluster"
+  }
+}

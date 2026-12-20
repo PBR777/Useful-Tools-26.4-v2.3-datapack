@@ -1,0 +1,26 @@
+{
+  "parent": "ut:root",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_cookie"
+          ]
+        }
+      }
+    },
+    "title": "知识饼干",
+    "description": "吸取经验曲奇内的精华！",
+    "show_toast": true
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 5
+  }
+}

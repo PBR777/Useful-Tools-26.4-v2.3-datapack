@@ -1,0 +1,18 @@
+{
+  "parent": "ut:place_display_box",
+  "display": {
+    "icon": {
+      "id": "blue_dye"
+    },
+    "title": "艺术收藏家",
+    "description": "用扳手更改展示箱羊毛的颜色"
+  },
+  "criteria": {
+    "": {
+        "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

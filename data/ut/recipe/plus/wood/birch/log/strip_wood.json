@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#birch_logs",
+  "result": {
+    "id": "stripped_birch_wood",
+    "count": 1
+  }
+}

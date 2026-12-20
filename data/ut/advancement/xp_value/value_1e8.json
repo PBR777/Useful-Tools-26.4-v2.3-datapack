@@ -1,0 +1,23 @@
+{
+  "parent": "ut:xp_value/value_1e7",
+  "display": {
+    "icon": {
+      "id": "netherite_block"
+    },
+    "title": "怎么可能存得下？",
+    "description": "在经验提取器里储存100000000点经验",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50000000,
+    "loot": [
+      "ut:nether_star",
+      "ut:blocks/xp_multiplier"
+    ]
+  }
+}

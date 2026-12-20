@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "snow",
+  "result": {
+    "id": "snowball"
+  }
+}

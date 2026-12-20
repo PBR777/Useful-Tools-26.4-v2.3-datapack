@@ -1,0 +1,37 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    " # ",
+    "#I#",
+    " # "
+  ],
+  "key": {
+    "#": "pointed_dripstone",
+    "I": "iron_sword"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "count": 8,
+    "components": {
+      "item_name": "地刺",
+      "custom_data": {
+        "id": "spike",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:spike/normal"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "spike"
+        }
+      }
+    }
+  }
+}

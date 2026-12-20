@@ -1,0 +1,28 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#D#",
+    "DED",
+    "#D#"
+  ],
+  "key": {
+    "#": "glowstone",
+    "D": "diamond",
+    "E": "ender_eye"
+  },
+  "result": {
+    "id": "warped_fungus_on_a_stick",
+    "components": {
+      "item_name": {"text": "荧光之眼", "color": "yellow"},
+      "custom_model_data": {
+        "strings": [
+          "ut:glow_eye"
+        ]
+      },
+      "!max_damage": {},
+      "custom_data": {
+        "id": "glow_eye"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#jungle_logs",
+  "result": {
+    "id": "jungle_sign",
+    "count": 3
+  }
+}

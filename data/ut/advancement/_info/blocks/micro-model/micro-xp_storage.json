@@ -1,0 +1,29 @@
+{
+  "parent": "ut:_info/blocks/micro-model/micro-wither_extractor",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:micro-xp_storage"
+          ]
+        }
+      }
+    },
+    "title": "经验存储堆模型",
+    "description": "",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/micro-xp_storage"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "ut:_info/items/portal",
+  "display": {
+    "icon": {
+      "id": "totem_of_undying",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:void_totem"
+          ]
+        }
+      }
+    },
+    "title": "虚空图腾                        ",
+    "description":[
+      "-在你掉下虚空时救你一命\n",
+      "-能当不死图腾使用"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/void_totem"
+    ]
+  }
+}

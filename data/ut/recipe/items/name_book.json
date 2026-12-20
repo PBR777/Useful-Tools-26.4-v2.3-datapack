@@ -1,0 +1,29 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "writable_book",
+    "name_tag",
+    "#ut:dye",
+    "#ut:dye",
+    "#ut:dye"
+  ],
+  "result": {
+    "id": "writable_book",
+    "components": {
+      "item_name": "命名之书",
+      "custom_model_data": {
+        "strings": [
+          "ut:name_book"
+        ]
+      },
+      "custom_data": {
+        "id": "name_book"
+      },
+      "writable_book_content": {
+        "pages": [
+          "\"命名位置...\""
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "ut:xp_value/value_1e4",
+  "display": {
+    "icon": {
+      "id": "iron_block"
+    },
+    "title": "比金质量还大！",
+    "description": "在经验提取器里储存100000点经验",
+    "frame": "goal"
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50000
+  }
+}

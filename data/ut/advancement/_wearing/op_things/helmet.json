@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "head": {
+                "predicates": {
+                  "custom_data": {
+                    "id": "op_helmet"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ut:items/op_things/helmet"
+  }
+}

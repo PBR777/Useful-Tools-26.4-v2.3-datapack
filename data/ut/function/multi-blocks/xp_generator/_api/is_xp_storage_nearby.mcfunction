@@ -1,0 +1,1 @@
+return run execute if entity @n[tag=multi-block.xp_storage.main,type=item_display,distance=..48]

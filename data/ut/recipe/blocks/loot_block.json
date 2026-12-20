@@ -1,0 +1,39 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "InI",
+    "nNn",
+    "IDI"
+  ],
+  "key": {
+    "n": "netherite_ingot",
+    "I": "iron_block",
+    "N": "nether_star",
+    "D": "dropper"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "生物战利品生成器",
+      "custom_data": {
+        "id": "loot_block",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:loot_block"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "loot_block"
+        }
+      },
+      "rarity": "rare"
+    }
+  }
+}

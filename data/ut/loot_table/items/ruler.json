@@ -1,0 +1,30 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "warped_fungus_on_a_stick",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "测距尺",
+                "custom_model_data": {
+                  "strings": [
+                    "ut:ruler"
+                  ]
+                },
+                "!max_damage": {},
+                "custom_data": {
+                  "id": "ruler"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+return run function ut:_api/experience_crystal/destroy {id:"creative_experience_crystal_block",color:"green"}

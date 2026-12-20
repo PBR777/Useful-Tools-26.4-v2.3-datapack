@@ -1,0 +1,27 @@
+{
+  "parent": "ut:_info/items/op_things/_armor_info",
+  "display": {
+    "icon": {
+      "id": "iron_helmet",
+      "components": {
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "下界之星头盔                        ",
+    "description":[
+      "-提供永久的饱和、夜视和水下呼吸效果"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/op_things/helmet"
+    ]
+  }
+}

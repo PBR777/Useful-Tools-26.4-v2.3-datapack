@@ -1,0 +1,113 @@
+{
+  "type": "crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "#N#",
+    "nCn",
+    "EIE"
+  ],
+  "key": {
+    "#": "firework_rocket",
+    "N": "netherite_chestplate",
+    "n": "netherite_ingot",
+    "C": "nether_star",
+    "E": "ender_pearl",
+    "I": "elytra"
+  },
+  "result": {
+    "id": "elytra",
+    "components": {
+      "item_name": "下界之星鞘翅",
+      "unbreakable": {},
+      "damage_resistant": {
+        "types": "#is_fire"
+      },
+      "enchantments": {
+        "protection": 4
+      },
+      "rarity": "epic",
+      "custom_data": {
+        "id": "op_elytra"
+      },
+      "attribute_modifiers": [
+        {
+          "id": "ut:op_elytra",
+          "type": "max_health",
+          "amount": 10.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "armor",
+          "amount": 11.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "armor_toughness",
+          "amount": 7.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "block_interaction_range",
+          "amount": 3.5,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "entity_interaction_range",
+          "amount": 5.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "knockback_resistance",
+          "amount": 1.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "explosion_knockback_resistance",
+          "amount": 1.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "attack_damage",
+          "amount": 2.0,
+          "operation": "add_multiplied_total",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "attack_damage",
+          "amount": 5.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "max_absorption",
+          "amount": 4.0,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "id": "ut:op_elytra",
+          "type": "block_break_speed",
+          "amount": 4.0,
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ]
+    }
+  }
+}

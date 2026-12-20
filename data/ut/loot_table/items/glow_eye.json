@@ -1,0 +1,30 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "warped_fungus_on_a_stick",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": {"text": "荧光之眼", "color": "yellow"},
+                "custom_model_data": {
+                  "strings": [
+                    "ut:glow_eye"
+                  ]
+                },
+                "!max_damage": {},
+                "custom_data": {
+                  "id": "glow_eye"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

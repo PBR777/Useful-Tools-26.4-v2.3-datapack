@@ -1,0 +1,39 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "WDW",
+    "WdW",
+    "#F#"
+  ],
+  "key": {
+    "W": "#planks",
+    "D": "dropper",
+    "#": "string",
+    "F": "fishing_rod",
+    "d": "diamond"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "细密过滤网",
+      "custom_data": {
+        "id": "fishing_block",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:fishing_block"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "fishing_block"
+        }
+      }
+    }
+  }
+}

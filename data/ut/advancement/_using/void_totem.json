@@ -1,0 +1,53 @@
+{
+  "criteria": {
+    "": {
+      "trigger": "location",
+      "conditions": {
+        "player": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "any_of",
+              "terms": [
+                {
+                  "type": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "equipment": {
+                      "mainhand": {
+                        "predicates": {
+                          "custom_data": {
+                            "id": "void_totem"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "equipment": {
+                      "offhand": {
+                        "predicates": {
+                          "custom_data": {
+                            "id": "void_totem"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "ut:under_zero"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ut:items/void_totem/use"
+  }
+}

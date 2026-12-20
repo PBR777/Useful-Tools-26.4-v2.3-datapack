@@ -1,0 +1,51 @@
+{
+  "type": "smoking",
+  "ingredient": "sniffer_egg",
+  "cookingtime": 4000,
+  "experience": 16,
+  "result": {
+    "id": "iron_nugget",
+    "components": {
+      "max_stack_size": 64,
+      "!max_damage": {},
+      "item_name": "煎嗅探兽蛋",
+      "food": {
+        "nutrition": 8,
+        "saturation": 24.0,
+        "can_always_eat": true
+      },
+      "consumable": {
+        "on_consume_effects": [
+          {
+            "type": "apply_effects",
+            "effects": [
+              {
+                "id": "strength",
+                "amplifier": 1,
+                "duration": 1200
+              },
+              {
+                "id": "resistance",
+                "amplifier": 0,
+                "duration": 1200
+              },
+              {
+                "id": "speed",
+                "amplifier": 1,
+                "duration": 1200
+              }
+            ]
+          }
+        ]
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:cooked_sniffer_egg"
+        ]
+      },
+      "custom_data": {
+        "id": "cooked_sniffer_egg"
+      }
+    }
+  }
+}

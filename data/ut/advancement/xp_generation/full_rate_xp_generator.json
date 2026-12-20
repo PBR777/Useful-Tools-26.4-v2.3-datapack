@@ -1,0 +1,19 @@
+{
+  "parent": "ut:xp_generation/build_xp_generator",
+  "display": {
+    "icon": {
+      "id": "nether_star",
+      "components": {
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "DDoS第一步",
+    "description": "与一台全速生产的经验聚合仓互动",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

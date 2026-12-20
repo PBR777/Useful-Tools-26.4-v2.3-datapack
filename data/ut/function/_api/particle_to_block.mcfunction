@@ -1,0 +1,1 @@
+$particle vibration{destination:{pos:$(block_pos),type:"block"},arrival_in_ticks:5}

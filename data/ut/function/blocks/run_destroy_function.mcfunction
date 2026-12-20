@@ -1,0 +1,1 @@
+$function ut:blocks/$(id)/destroy

@@ -1,0 +1,36 @@
+{
+  "parent": "ut:_info/blocks/spike",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:spike/diamond"
+          ]
+        }
+      }
+    },
+    "title": "钻石地刺                        ",
+    "description": [
+      "-每次对生物造成24点伤害\n",
+      "-算作玩家击杀\n",
+      "-可以造成击退\n",
+      "-可以伤害免疫摔落伤害的生物\n",
+      "-能伤害到固体方块上的生物\n\n",
+      "-需要放置在固体方块上"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/diamond_spike"
+    ]
+  }
+}

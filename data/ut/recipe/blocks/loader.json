@@ -1,0 +1,36 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    " # ",
+    "#E#",
+    " # "
+  ],
+  "key": {
+    "#": "iron_block",
+    "E": "ender_pearl"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "区块加载器",
+      "custom_data": {
+        "id": "loader",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:loader"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "loader"
+        }
+      }
+    }
+  }
+}

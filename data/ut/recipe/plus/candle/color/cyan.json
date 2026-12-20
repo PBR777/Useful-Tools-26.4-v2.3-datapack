@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:candles",
+  "result": {
+    "id": "cyan_candle"
+  }
+}

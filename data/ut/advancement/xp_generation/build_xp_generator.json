@@ -1,0 +1,22 @@
+{
+  "parent": "ut:xp_generation/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_generator"
+          ]
+        }
+      }
+    },
+    "title": "无中生有",
+    "description": "建造一台经验聚合堆"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

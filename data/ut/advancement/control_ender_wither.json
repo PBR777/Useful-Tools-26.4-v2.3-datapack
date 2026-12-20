@@ -1,0 +1,18 @@
+{
+  "parent": "ut:craft_op_things/control_wand",
+  "display": {
+    "icon": {
+      "id": "wither_skeleton_skull"
+    },
+    "title": "硬控凋灵",
+    "description": "用控制之仗控制凋灵"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 80
+  }
+}

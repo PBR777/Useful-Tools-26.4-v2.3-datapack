@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:wrench"
+          ]
+        }
+      }
+    },
+    "title": "实用工具",
+    "description": "“实用工具” by PBR777",
+    "background": "ut:block/connected_glass/inside",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "tick"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "ut:items/wrench"
+    ]
+  }
+}

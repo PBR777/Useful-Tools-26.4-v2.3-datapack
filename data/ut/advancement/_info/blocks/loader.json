@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/blocks/display_box",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:loader"
+          ]
+        }
+      }
+    },
+    "title": "区块加载器                        ",
+    "description": [
+      "-强制加载所在区块\n",
+      {"text": "（请不要在同个区块内放置多个！）", "color": "blue", "italic": true},
+      {"text": "（你会后悔的！）", "color": "blue", "italic": true}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/loader"
+    ]
+  }
+}

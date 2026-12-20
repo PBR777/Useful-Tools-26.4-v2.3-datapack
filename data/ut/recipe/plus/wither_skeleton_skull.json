@@ -1,0 +1,17 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BWB",
+    "BSB"
+  ],
+  "key": {
+    "B": "bone_block",
+    "W": "wither_skeleton_skull",
+    "S": "soul_sand"
+  },
+  "result": {
+    "id": "wither_skeleton_skull",
+    "count": 2
+  }
+}

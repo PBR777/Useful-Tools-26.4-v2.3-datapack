@@ -1,0 +1,26 @@
+{
+  "parent": "ut:build_wither_extractor",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+          "custom_model_data": {
+            "strings": [
+              "ut:nether_star_block"
+            ]
+          }
+      }
+    },
+    "title": "无穷无尽",
+    "description": "让凋灵提取仓的效益最大化！",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 65536
+  }
+}

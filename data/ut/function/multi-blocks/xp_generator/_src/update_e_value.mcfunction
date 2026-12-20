@@ -1,0 +1,2 @@
+execute if entity @s[tag=multi-block.xp_generator.process_bar_red] run return run function ut:multi-blocks/xp_storage/_api/set_process_bar with storage ut:temp o
+$data modify entity @s text set value ["", {text: "$(text)", color: "blue"}, " / ", {text: "2147483647", color: "green"}]

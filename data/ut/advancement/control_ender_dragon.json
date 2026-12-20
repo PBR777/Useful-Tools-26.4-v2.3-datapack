@@ -1,0 +1,18 @@
+{
+  "parent": "ut:craft_op_things/control_wand",
+  "display": {
+    "icon": {
+      "id": "dragon_egg"
+    },
+    "title": "硬控末影龙",
+    "description": "用控制之仗控制末影龙"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 80
+  }
+}

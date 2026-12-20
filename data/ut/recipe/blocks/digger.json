@@ -1,0 +1,40 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#D#",
+    "iWi",
+    "iAi"
+  ],
+  "key": {
+    "#": "iron_block",
+    "D": "dropper",
+    "i": "iron_ingot",
+    "W": "#ut:glass",
+    "A": "amethyst_shard"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "激光挖矿机",
+      "rarity": "uncommon",
+      "custom_data": {
+        "id": "digger",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:digger"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "digger"
+        }
+      }
+    }
+  }
+}

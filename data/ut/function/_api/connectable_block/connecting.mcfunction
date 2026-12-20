@@ -1,0 +1,2 @@
+$data modify storage ut:temp model_data.id set value "$(id)"
+$execute as @e[tag=$(id).main,type=item_display,distance=..1.2] at @s align xyz positioned ~0.1 ~0.1 ~0.1 run function ut:_api/connectable_block/connecting_each {id:"$(id)"}

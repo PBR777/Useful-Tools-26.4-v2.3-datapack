@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "ghast_spawn_egg",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "漏斗过滤器",
+                "custom_data": {
+                  "id": "filter",
+                  "is_block": true
+                },
+                "custom_model_data": {
+                  "strings": [
+                    "ut:filter/item"
+                  ]
+                },
+                "entity_data": {
+                  "id": "marker",
+                  "Tags": [
+                    "block.placing"
+                  ],
+                  "data": {
+                    "id": "filter",
+                    "place_on": "hopper"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

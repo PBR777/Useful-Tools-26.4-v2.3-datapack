@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:glass",
+  "result": {
+    "id": "brown_stained_glass"
+  }
+}

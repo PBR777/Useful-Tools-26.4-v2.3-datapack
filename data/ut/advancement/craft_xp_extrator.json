@@ -1,0 +1,28 @@
+{
+  "parent": "ut:consume_xp_cookie",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_extractor/empty"
+          ]
+        }
+      }
+    },
+    "title": "特殊注射器",
+    "description": "制作经验提取器来帮助你储存经验！"
+  },
+  "criteria": {
+    "": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "ut:items/xp_extractor"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 8192
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "ut:_info/items/ore_finders/lvl-3",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:diamond_ore_finder"
+          ]
+        }
+      }
+    },
+    "title": "IV级探矿镐                        ",
+    "description":[
+      ["",{"text": "IV级探矿镐", "color": "blue"}, "可探测：\n"],
+      {"text": "  └[煤矿, 铜矿, 铁矿, 青金石, 金矿, 红石, 钻石, 绿宝石, 远古遗骸]", "color": "blue"}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/ore_finders/diamond"
+    ]
+  }
+}

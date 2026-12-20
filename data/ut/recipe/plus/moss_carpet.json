@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "moss_block",
+  "result": {
+    "id": "moss_carpet",
+    "count": 4
+  }
+}

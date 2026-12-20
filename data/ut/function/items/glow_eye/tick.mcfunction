@@ -1,0 +1,1 @@
+effect give @e[distance=0.1..128,type=!#ut:isnt_mob] glowing 1 0 true

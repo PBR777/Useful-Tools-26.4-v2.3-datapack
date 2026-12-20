@@ -1,0 +1,73 @@
+{
+  "type": "sequence",
+  "functions": [
+    {
+      "type": "set_components",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_extractor/empty"
+          ]
+        }
+      },
+      "condition": {
+        "type": "entity_scores",
+        "entity": "this",
+        "scores": {
+          "counter7": 0
+        }
+      }
+    },
+    {
+      "type": "set_components",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_extractor/default"
+          ]
+        }
+      },
+      "condition": {
+        "type": "entity_scores",
+        "entity": "this",
+        "scores": {
+          "counter7": {
+            "min": 1,
+            "max": 2147483646
+          }
+        }
+      }
+    },
+    {
+      "type": "set_components",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_extractor/full"
+          ]
+        },
+        "rarity": "epic"
+      },
+      "condition": {
+        "type": "entity_scores",
+        "entity": "this",
+        "scores": {
+          "counter7": 2147483647
+        }
+      }
+    },
+    {
+      "type": "set_custom_data",
+      "tag": {
+        "full": true
+      },
+      "condition": {
+        "type": "entity_scores",
+        "entity": "this",
+        "scores": {
+          "counter7": 2147483647
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "ut:_info/items/name_book",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:echo_scroll"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "回响卷轴                        ",
+    "description":[
+      "-使用时：\n",
+      "  └传送至上一次死亡地点\n",
+      "-消耗品"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/echo_scroll"
+    ]
+  }
+}

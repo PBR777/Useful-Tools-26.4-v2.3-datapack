@@ -1,0 +1,1 @@
+$return run execute as @p[tag=InteractingPlayer] if data entity @s {UUID:$(build_player)}

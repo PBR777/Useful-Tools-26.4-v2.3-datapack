@@ -1,0 +1,28 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "golden_apple",
+    "golden_carrot",
+    "totem_of_undying",
+    "torchflower",
+    "glistering_melon_slice",
+    "rabbit_stew",
+    "diamond"
+  ],
+  "result": {
+    "id": "warped_fungus_on_a_stick",
+    "components": {
+      "item_name": {"text": "心之容器", "color": "red"},
+      "custom_model_data": {
+        "strings": [
+          "ut:heart"
+        ]
+      },
+      "!max_damage": {},
+      "max_stack_size": 20,
+      "custom_data": {
+        "id": "heart"
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+execute as @n[tag=xp_collector.main,type=item_display,distance=..8] at @s run function ut:blocks/xp_collector/api/update_value

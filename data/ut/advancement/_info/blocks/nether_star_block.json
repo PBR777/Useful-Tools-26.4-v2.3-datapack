@@ -1,0 +1,37 @@
+{
+  "parent": "ut:_info/blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:nether_star_block"
+          ]
+        }
+      }
+    },
+    "title": "下界之星块                        ",
+    "description": [
+      "-破坏时：\n",
+      "  └掉落4x下界之星\n",
+      {"text": "-无法充当信标底座\n\n", "color": "red"},
+      ["-关于",{"text":"经验聚合仓","color":"blue"},": \n"],
+      "  ├F: 14000\n",
+      "  ├T: 640\n",
+      "  └E: -"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/nether_star_block"
+    ]
+  }
+}

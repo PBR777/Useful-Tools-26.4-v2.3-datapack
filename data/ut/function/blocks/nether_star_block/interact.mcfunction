@@ -1,0 +1,1 @@
+function ut:multi-blocks/_api/detect {id: "wither_extractor", pos: "^-2 ^-5 ^-2"}

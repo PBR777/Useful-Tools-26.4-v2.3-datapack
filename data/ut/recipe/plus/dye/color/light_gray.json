@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:dye",
+  "result": {
+    "id": "light_gray_dye"
+  }
+}

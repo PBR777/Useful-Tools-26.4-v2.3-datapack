@@ -1,0 +1,18 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "N/N",
+    "DnD",
+    "N/N"
+  ],
+  "key": {
+    "N": "netherite_ingot",
+    "n": "nether_star",
+    "D": "diamond_block",
+    "/": "breeze_rod"
+  },
+  "result": {
+    "id": "nether_star",
+    "count": 2
+  }
+}

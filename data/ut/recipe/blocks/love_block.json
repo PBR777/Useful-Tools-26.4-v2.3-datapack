@@ -1,0 +1,37 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#D#",
+    "#I#",
+    "#D#"
+  ],
+  "key": {
+    "#": "golden_carrot",
+    "D": "dispenser",
+    "I": "iron_block"
+  },
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "动物繁殖机",
+      "custom_data": {
+        "id": "love_block",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:love_block"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "love_block"
+        }
+      }
+    }
+  }
+}

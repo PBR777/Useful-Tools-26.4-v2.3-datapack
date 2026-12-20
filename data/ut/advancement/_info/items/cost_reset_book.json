@@ -1,0 +1,34 @@
+{
+  "parent": "ut:_info/items/glow_eye",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:cost_reset_book"
+          ]
+        }
+      }
+    },
+    "title": "附魔惩罚重置书                        ",
+    "description":[
+      "-使用时：\n",
+      "  ├重置副手物品的附魔惩罚\n",
+      "  └需要消耗112点经验值（8级）\n",
+      "-消耗品"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/cost_reset_book"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "match_tool",
+          "predicate": {
+            "items": "ghast_spawn_egg",
+            "predicates": {
+              "custom_data": {
+                "is_block": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ut:blocks/placing"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "ut:_info/blocks/connected_glass",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:display_box"
+          ]
+        }
+      }
+    },
+    "title": "物品展示箱                        ",
+    "description": [
+      "-放置时将副手物品自动放入展示\n",
+      "-展示时会自动旋转物品\n",
+      "-扳手对其右键时可以更变颜色\n",
+      {"text": "（似乎还有着一个成就...）", "color": "blue", "italic": true}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/display_box"
+    ]
+  }
+}

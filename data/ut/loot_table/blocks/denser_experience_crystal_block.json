@@ -1,0 +1,50 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "ghast_spawn_egg",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "高密度经验晶体块",
+                "rarity": "rare",
+                "custom_data": {
+                  "id": "denser_experience_crystal_block",
+                  "is_block": true,
+                  "fuel": {
+                    "fuel1": 27935000,
+                    "fuel2": 160
+                  }
+                },
+                "lore": [
+                  {"italic": false, "text": "经验聚合仓："},
+                  {"italic": false, "text": "  ├F: 27935000"},
+                  {"italic": false, "text": "  ├T: 160"},
+                  {"italic": false, "text": "  └E: 800000"}
+                ],
+                "custom_model_data": {
+                  "strings": [
+                    "ut:denser_experience_crystal_block"
+                  ]
+                },
+                "entity_data": {
+                  "id": "marker",
+                  "Tags": [
+                    "block.placing"
+                  ],
+                  "data": {
+                    "id": "denser_experience_crystal_block"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

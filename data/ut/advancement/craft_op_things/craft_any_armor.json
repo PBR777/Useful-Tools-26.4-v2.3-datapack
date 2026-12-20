@@ -1,0 +1,51 @@
+{
+    "parent": "ut:craft_op_things/craft_any",
+    "display": {
+      "icon": {
+        "id": "netherite_chestplate",
+        "components": {
+          "enchantment_glint_override": true
+        }
+      },
+      "title": "坚不可摧",
+      "description": "制作任意下界之星装备",
+      "frame": "goal"
+    },
+    "criteria": {
+      "helmet": {
+        "trigger": "recipe_crafted",
+        "conditions": {
+          "recipes": "ut:items/op_things/helmet"
+        }
+      },
+      "elytra": {
+        "trigger": "recipe_crafted",
+        "conditions": {
+          "recipes": "ut:items/op_things/elytra"
+        }
+      },
+      "leggings": {
+        "trigger": "recipe_crafted",
+        "conditions": {
+          "recipes": "ut:items/op_things/leggings"
+        }
+      },
+      "boots": {
+        "trigger": "recipe_crafted",
+        "conditions": {
+          "recipes": "ut:items/op_things/boots"
+        }
+      }
+    },
+    "requirements": [
+      [
+        "helmet",
+        "elytra",
+        "leggings",
+        "boots"
+      ]
+    ],
+    "rewards": {
+      "experience": 4096
+    }
+  }

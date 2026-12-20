@@ -1,0 +1,32 @@
+{
+  "parent": "ut:_info/blocks/love_block",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:smelter"
+          ]
+        }
+      }
+    },
+    "title": "熔炼器                        ",
+    "description": [
+      "-尝试熔炼或烟熏后方的掉落物并生成在前方\n",
+      "-无法熔炼和烟熏的物品会被略过"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/smelter"
+    ]
+  }
+}

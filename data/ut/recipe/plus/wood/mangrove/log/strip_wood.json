@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#mangrove_logs",
+  "result": {
+    "id": "stripped_mangrove_wood",
+    "count": 1
+  }
+}

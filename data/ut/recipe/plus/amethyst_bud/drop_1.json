@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "small_amethyst_bud",
+  "result": {
+    "id": "amethyst_shard"
+  }
+}

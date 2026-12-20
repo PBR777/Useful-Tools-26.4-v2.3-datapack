@@ -1,0 +1,43 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "crossbow",
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "item_name": "下界之星弩",
+                "custom_model_data": {
+                  "strings": [
+                    "ut:op_crossbow"
+                  ]
+                },
+                "charged_projectiles": [
+                  {
+                    "id": "arrow"
+                  }
+                ],
+                "enchantments": {
+                    "piercing": 140,
+                    "quick_charge": 5
+                },
+                "!max_damage": {},
+                "damage_resistant": {
+                  "types": "#is_fire"
+                },
+                "rarity": "epic",
+                "custom_data": {
+                  "id": "op_crossbow"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

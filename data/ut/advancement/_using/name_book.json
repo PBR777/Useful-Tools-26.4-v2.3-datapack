@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "flags": {
+              "is_sneaking": true
+            },
+            "equipment": {
+              "mainhand": {
+                "predicates": {
+                  "custom_data": {
+                    "id": "name_book"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ut:items/name_book/use"
+  }
+}

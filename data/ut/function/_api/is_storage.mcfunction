@@ -1,0 +1,1 @@
+return run execute store success score @s counter9 if data block ~ ~ ~ Items

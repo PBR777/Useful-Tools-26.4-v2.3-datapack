@@ -1,0 +1,1 @@
+execute if entity @s[level=8..] if data entity @s equipment.offhand.components."minecraft:repair_cost" run function ut:items/cost_reset_book/reset

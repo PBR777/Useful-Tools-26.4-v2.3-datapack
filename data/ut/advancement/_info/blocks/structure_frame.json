@@ -1,0 +1,29 @@
+{
+  "parent": "ut:_info/blocks/nether_star_block",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:structure_frame/0"
+          ]
+        }
+      }
+    },
+    "title": "结构框架                        ",
+    "description": "-多方块结构的基本单位",
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/structure_frame"
+    ]
+  }
+}

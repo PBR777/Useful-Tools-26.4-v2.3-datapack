@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#wool_carpets",
+  "result": {
+    "id": "light_gray_carpet"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "ut:xp_value/value_1e8",
+  "display": {
+    "icon": {
+      "id": "nether_star"
+    },
+    "title": "可能..",
+    "description": "在经验提取器里储存1000000000点经验",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 100000000,
+    "loot": [
+      "ut:nether_star",
+      "ut:blocks/xp_multiplier",
+      "ut:blocks/xp_multiplier",
+      "ut:blocks/xp_multiplier"
+    ]
+  }
+}

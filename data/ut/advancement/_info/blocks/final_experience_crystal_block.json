@@ -1,0 +1,31 @@
+{
+  "parent": "ut:_info/blocks/perfect_experience_crystal_block",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:final_experience_crystal_block"
+          ]
+        }
+      }
+    },
+    "title": "终极经验晶体块                        ",
+    "description": [
+      "-最高级的晶体块\n",
+      {"text":"（没有特殊功能！）\n","italic":true,"color":"blue"},
+      ["-关于",{"text":"经验聚合仓","color":"blue"},": \n"],
+      "  ├F: 2147483647\n",
+      "  ├T: 35000\n",
+      "  └E: 80000000"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

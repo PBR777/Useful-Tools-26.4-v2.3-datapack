@@ -1,0 +1,1 @@
+function ut:multi-blocks/_api/detect {id:"xp_storage",pos:"^-7 ^-7 ^-14"}

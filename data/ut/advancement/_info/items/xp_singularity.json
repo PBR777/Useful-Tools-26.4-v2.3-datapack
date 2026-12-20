@@ -1,0 +1,28 @@
+{
+  "parent": "ut:_info/items/xp_cookie",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_multiplier/core"
+          ]
+        }
+      }
+    },
+    "title": {"text": "经验奇点                       ", "color": "dark_green"},
+    "description":[
+      ["只可通过破坏含有经验的", {"text": "经验制造机", "color": "blue"}, "获得\n"],
+      "-放置于副手且使用扳手与经验制造机互动时：\n",
+      ["  └将所含经验导入到指定", {"text": "经验制造机", "color": "blue"}]
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

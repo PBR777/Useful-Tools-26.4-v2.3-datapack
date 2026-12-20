@@ -1,0 +1,48 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#TT",
+    "T/ ",
+    " / "
+  ],
+  "key": {
+    "#": "diamond_block",
+    "T": "diamond",
+    "/": "stick"
+  },
+  "result": {
+    "id": "warped_fungus_on_a_stick",
+    "components": {
+      "item_name": "钻石探矿镐",
+      "lore": [
+        {"text": "探矿镐等级：IV", "color": "green", "italic": false}
+      ],
+      "custom_model_data": {
+        "strings": [
+          "ut:diamond_ore_finder"
+        ]
+      },
+      "!max_damage": {},
+      "custom_data": {
+        "id": "ore_finder",
+        "lvl": 4
+      },
+      "attribute_modifiers": [
+        {
+          "id": "ut:ore_finder",
+          "type": "attack_speed",
+          "amount": -2.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "id": "ut:ore_finder",
+          "type": "attack_damage",
+          "amount": 5.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    }
+  }
+}

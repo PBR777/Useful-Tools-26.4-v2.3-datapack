@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/blocks/pickaxe_block",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:love_block"
+          ]
+        }
+      }
+    },
+    "title": "动物繁殖机                        ",
+    "description": [
+      "-每1分钟：\n",
+      "  └尝试繁殖半径5格内的动物\n",
+      "-在繁殖冷却的动物不会被繁殖"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/love_block"
+    ]
+  }
+}

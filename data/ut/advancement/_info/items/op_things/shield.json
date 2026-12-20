@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/items/op_things/universal_tool",
+  "display": {
+    "icon": {
+      "id": "shield",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:op_shield"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "下界之星盾                        ",
+    "description":[
+      "-给予更多的横扫伤害\n",
+      "-还能增加1倍伤害和消除身上的火焰"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/op_things/shield"
+    ]
+  }
+}

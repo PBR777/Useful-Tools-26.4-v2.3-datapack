@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_storage_controller"
+          ]
+        }
+      }
+    },
+    "title": "实用工具-经验时代",
+    "description": "建造一台经验存储堆",
+    "background": "ut:block/experience_crystal_block",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

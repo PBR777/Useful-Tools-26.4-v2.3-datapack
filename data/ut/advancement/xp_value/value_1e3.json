@@ -1,0 +1,21 @@
+{
+  "parent": "ut:craft_xp_extrator",
+  "display": {
+    "icon": {
+      "id": "experience_bottle",
+      "components": {
+        "!enchantment_glint_override": {}
+      }
+    },
+    "title": "经验初学者",
+    "description": "在经验提取器里储存1000点经验"
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 500
+  }
+}

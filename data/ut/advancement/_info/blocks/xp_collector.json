@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_collector"
+          ]
+        }
+      }
+    },
+    "title": "经验收集器                        ",
+    "description": [
+      "-收集5格内的经验球\n",
+      "-每1分钟：\n",
+      ["  └自动生成", {"text": "经验曲奇", "color": "blue"}, "并存入上方的容器中"]
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/xp_collector"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "ut:root",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:portal"
+          ]
+        }
+      }
+    },
+    "title": "记录，使用，传送！",
+    "description": "使用传送器记录坐标"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  }
+}

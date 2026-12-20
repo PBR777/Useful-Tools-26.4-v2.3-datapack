@@ -1,0 +1,35 @@
+{
+  "parent": "ut:_info/blocks/loader",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:fishing_block"
+          ]
+        }
+      }
+    },
+    "title": "细密过滤网                        ",
+    "description": [
+      "-每1分钟：\n",
+      ["  └尝试生成水中的宝藏", {"text": "（像鹦鹉螺壳）\n", "color": "blue"}],
+      "   并放入上方的容器\n",
+      {"text": "-无法钓取附魔书\n", "color": "red"},
+      {"text": "（说罢了就是全自动宝藏钓鱼机）", "color": "blue", "italic": true}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/fishing_block"
+    ]
+  }
+}

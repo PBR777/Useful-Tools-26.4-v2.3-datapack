@@ -1,0 +1,83 @@
+{
+  "type": "crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "nNn",
+    "SHS",
+    "RFR"
+  ],
+  "key": {
+    "n": "netherite_ingot",
+    "N": "netherite_leggings",
+    "S": "sugar",
+    "H": "nether_star",
+    "R": "rabbit_foot",
+    "F": "feather"
+  },
+  "result": {
+    "id": "golden_leggings",
+    "components": {
+      "item_name": "下界之星护腿",
+      "!max_damage": {},
+      "damage_resistant": {
+        "types": "#is_fire"
+      },
+      "enchantment_glint_override": true,
+      "rarity": "epic",
+      "custom_data": {
+        "id": "op_leggings"
+      },
+      "attribute_modifiers": [
+        {
+          "id": "ut:op_leggings",
+          "type": "max_health",
+          "amount": 10.0,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "id": "ut:op_leggings",
+          "type": "armor",
+          "amount": 9.0,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "id": "ut:op_leggings",
+          "type": "movement_speed",
+          "amount": 1.5,
+          "operation": "add_multiplied_total",
+          "slot": "legs"
+        },
+        {
+          "id": "ut:op_leggings",
+          "type": "armor_toughness",
+          "amount": 5.0,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "id": "ut:op_leggings",
+          "type": "sneaking_speed",
+          "amount": 0.667,
+          "operation": "add_multiplied_base",
+          "slot": "legs"
+        },
+        {
+          "id": "ut:op_leggings",
+          "type": "movement_efficiency",
+          "amount": 1.0,
+          "operation": "add_value",
+          "slot": "legs"
+        },
+        {
+          "id": "ut:op_leggings",
+          "type": "step_height",
+          "amount": 0.5,
+          "operation": "add_value",
+          "slot": "legs"
+        }
+      ]
+    }
+  }
+}

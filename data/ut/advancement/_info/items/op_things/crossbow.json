@@ -1,0 +1,41 @@
+{
+  "parent": "ut:_info/items/op_things/shield",
+  "display": {
+    "icon": {
+      "id": "crossbow",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:op_crossbow"
+          ]
+        },
+        "enchantment_glint_override": true,
+        "charged_projectiles": [
+          {
+            "id": "arrow"
+          }
+        ]
+      }
+    },
+    "title": "下界之星弩                        ",
+    "description":[
+      "-发射出不受重力影响的箭矢\n",
+      "-自动上弦\n",
+      "-拥有比普通弩更高的伤害\n",
+      "-箭矢会在插到地面时造成范围伤害并附加凋零效果\n\n",
+      {"text": "-警告：箭矢自带穿透效果，请不要为其附魔穿透，这会破坏原有的工作方式", "color": "red"}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/op_things/crossbow"
+    ]
+  }
+}

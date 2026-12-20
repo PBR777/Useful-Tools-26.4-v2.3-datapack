@@ -1,0 +1,1 @@
+$return run function ut:blocks/$(id)/interact

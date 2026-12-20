@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/items/wrench",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:glow_eye"
+          ]
+        }
+      }
+    },
+    "title": {"text": "荧光之眼                        ", "color": "yellow"},
+    "description":[
+      "-使用时：\n",
+      "  └切换模式\n",
+      "-启用时会高亮128格内的生物"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/glow_eye"
+    ]
+  }
+}

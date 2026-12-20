@@ -1,0 +1,19 @@
+{
+  "parent": "ut:xp_value/value_1e6",
+  "display": {
+    "icon": {
+      "id": "diamond_block"
+    },
+    "title": "能填满整个银河系",
+    "description": "在经验提取器里储存10000000点经验",
+    "frame": "goal"
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "experience": 5000000
+  }
+}

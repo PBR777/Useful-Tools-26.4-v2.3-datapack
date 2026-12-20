@@ -1,0 +1,9 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "soul_soil"
+  ],
+  "result": {
+    "id": "soul_sand"
+  }
+}

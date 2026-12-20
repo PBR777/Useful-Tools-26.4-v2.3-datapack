@@ -1,0 +1,28 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:glass",
+  "result": {
+    "id": "ghast_spawn_egg",
+    "components": {
+      "item_name": "无框玻璃",
+      "custom_data": {
+        "id": "connected_glass",
+        "is_block": true
+      },
+      "custom_model_data": {
+        "strings": [
+          "ut:connected_glass/0"
+        ]
+      },
+      "entity_data": {
+        "id": "marker",
+        "Tags": [
+          "block.placing"
+        ],
+        "data": {
+          "id": "connected_glass"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "feather",
+    "totem_of_undying",
+    "feather"
+  ],
+  "result": {
+    "id": "totem_of_undying",
+    "components": {
+      "item_name": "虚空图腾",
+      "custom_model_data": {
+        "strings": [
+          "ut:void_totem"
+        ]
+      },
+      "rarity": "rare",
+      "!max_damage": {},
+      "custom_data": {
+        "id": "void_totem"
+      }
+    }
+  }
+}

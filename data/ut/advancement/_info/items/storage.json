@@ -1,0 +1,32 @@
+{
+  "parent": "ut:_info/items/wrench",
+  "display": {
+    "icon": {
+      "id": "warped_fungus_on_a_stick",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:storage"
+          ]
+        }
+      }
+    },
+    "title": "便携存储                        ",
+    "description":[
+      "-使用时：\n",
+      "  └切换储存的快捷栏"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/storage"
+    ]
+  }
+}

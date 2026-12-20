@@ -1,0 +1,1 @@
+$execute as @e[type=item_display,distance=..128,tag=multi-block.part,tag=multi-block.part.$(uuid0)-$(uuid1)-$(uuid2)-$(uuid3)] run function ut:multi-blocks/_src/break with entity @s item.components."minecraft:custom_data"."multi-block"

@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#ut:glass",
+  "result": {
+    "id": "glass"
+  }
+}

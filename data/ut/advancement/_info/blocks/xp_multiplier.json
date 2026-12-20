@@ -1,0 +1,37 @@
+{
+  "parent": "ut:_info/blocks/xp_creator",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_multiplier"
+          ]
+        }
+      }
+    },
+    "title": "经验倍增器                        ",
+    "description": [
+      "-为8格内所有的经验制造机提供基础经验值的0.8倍率加成！\n",
+      "-计算公式如下：\n",
+      "  └基础经验产出x(1+0.8x倍增器数量)=最终经验产出\n\n",
+      ["-关于",{"text":"经验聚合仓","color":"blue"},": \n"],
+      "  ├F: -\n",
+      "  ├T: -\n",
+      "  └E: 30000"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/xp_multiplier"
+    ]
+  }
+}

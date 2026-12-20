@@ -1,0 +1,1 @@
+$execute positioned ~-1 ~-4 ~-1 align xyz as @e[dx=2,dy=3,dz=2,type=wither] run function ut:multi-blocks/wither_extractor/$(action)_ai

@@ -1,0 +1,7 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#beds",
+  "result": {
+    "id": "black_bed"
+  }
+}

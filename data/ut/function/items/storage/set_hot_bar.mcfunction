@@ -1,0 +1,1 @@
+$item replace entity @s container.$(index) from entity @s weapon.mainhand

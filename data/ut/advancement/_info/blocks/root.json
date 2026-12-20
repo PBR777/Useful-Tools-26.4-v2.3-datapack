@@ -1,0 +1,30 @@
+{
+  "parent": "ut:_info/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:nether_star_block"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "方块                        ",
+    "description": [
+      "-本数据包方块一律无法通过正常挖掘破坏\n",
+      "-若要破坏请见进度：\n",
+      "  └..\\实用工具手册\\物品\\扳手"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false,
+    "frame": "challenge"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

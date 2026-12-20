@@ -1,0 +1,34 @@
+{
+  "parent": "ut:_info/items/op_things/_info",
+  "display": {
+    "icon": {
+      "id": "netherite_sword",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:universal_tool"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "下界之星全能工具                        ",
+    "description":[
+      "-拥有极快挖掘速度的全能工具\n",
+      "-不毁\n",
+      "-还能当武器使用！"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/op_things/universal_tool"
+    ]
+  }
+}

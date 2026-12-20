@@ -1,0 +1,30 @@
+{
+  "parent": "ut:_info/blocks/root",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:micro-wither_extractor"
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": "微缩模型                        ",
+    "description": [
+      "-多方块结构的1:16模型\n",
+      "-可以当摆件观赏\n",
+      "-用扳手互动更改缩放"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  }
+}

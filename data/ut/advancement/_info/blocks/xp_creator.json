@@ -1,0 +1,36 @@
+{
+  "parent": "ut:_info/blocks/xp_collector",
+  "display": {
+    "icon": {
+      "id": "ghast_spawn_egg",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:xp_creator"
+          ]
+        }
+      }
+    },
+    "title": "经验制造机                        ",
+    "description": [
+      "-每1分钟：",
+      "  └尝试生成（注入的经验/100）点经验并放入8格内最近的经验收集器\n",
+      "-扳手右键时：\n",
+      "  └将副手经验提取器储存的全部经验注入\n\n",
+      "-最多能注入10000000点经验\n",
+      {"text": "-注入多余的经验会被奇点销毁！", "color": "red"}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:blocks/xp_creator"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "stonecutting",
+  "ingredient": "#spruce_logs",
+  "result": {
+    "id": "stripped_spruce_wood",
+    "count": 1
+  }
+}

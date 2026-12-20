@@ -1,0 +1,34 @@
+{
+  "parent": "ut:_info/items/root",
+  "display": {
+    "icon": {
+      "id": "iron_nugget",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:cooked_sniffer_egg"
+          ]
+        }
+      }
+    },
+    "title": "煎嗅探兽蛋                        ",
+    "description":[
+      "饱食度：8，饱和度：24.0\n",
+      "-在中后期但还没下界之星头盔的过渡期时是不错的食物\n",
+      {"text": "（不要尝试用熔炉烹饪它，那真的会很久！）", "color": "blue", "italic": true}
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/cooked_sniffer_egg",
+      "ut:items/cooked_sniffer_egg_via_smoking"
+    ]
+  }
+}

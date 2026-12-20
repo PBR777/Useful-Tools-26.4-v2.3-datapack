@@ -1,0 +1,33 @@
+{
+  "parent": "ut:_info/items/ruler",
+  "display": {
+    "icon": {
+      "id": "writable_book",
+      "components": {
+        "custom_model_data": {
+          "strings": [
+            "ut:name_book"
+          ]
+        }
+      }
+    },
+    "title": "命名之书                        ",
+    "description":[
+      "-持在主手并潜行时：\n",
+      "  └尝试将副手的物品命名为书第一页的文字\n",
+      "-需要 Raw JSON\n"
+    ],
+    "announce_to_chat": false,
+    "show_toast": false
+  },
+  "criteria": {
+    "": {
+      "trigger": "impossible"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ut:items/name_book"
+    ]
+  }
+}
